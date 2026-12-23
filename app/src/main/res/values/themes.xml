@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- El modo oscuro no necesita otro tema: solo cambian los colores de values-night. -->
+    <style name="Theme.Trabajadera" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primario</item>
+        <item name="colorOnPrimary">@color/sobre_primario</item>
+        <item name="colorPrimaryContainer">@color/primario_contenedor</item>
+        <item name="colorOnPrimaryContainer">@color/sobre_primario_contenedor</item>
+        <item name="colorPrimaryInverse">@color/primario_inverso</item>
+        <item name="colorSecondary">@color/secundario</item>
+        <item name="colorOnSecondary">@color/sobre_secundario</item>
+        <item name="colorSecondaryContainer">@color/secundario_contenedor</item>
+        <item name="colorOnSecondaryContainer">@color/sobre_secundario_contenedor</item>
+        <item name="colorTertiary">@color/terciario</item>
+        <item name="colorOnTertiary">@color/sobre_terciario</item>
+        <item name="colorTertiaryContainer">@color/terciario_contenedor</item>
+        <item name="colorOnTertiaryContainer">@color/sobre_terciario_contenedor</item>
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/sobre_error</item>
+        <item name="colorErrorContainer">@color/error_contenedor</item>
+        <item name="colorOnErrorContainer">@color/sobre_error_contenedor</item>
+        <item name="android:colorBackground">@color/superficie</item>
+        <item name="colorOnBackground">@color/sobre_superficie</item>
+        <item name="colorSurface">@color/superficie</item>
+        <item name="colorOnSurface">@color/sobre_superficie</item>
+        <item name="colorSurfaceVariant">@color/superficie_variante</item>
+        <item name="colorOnSurfaceVariant">@color/sobre_superficie_variante</item>
+        <item name="colorSurfaceContainerLowest">@color/superficie_minima</item>
+        <item name="colorSurfaceContainerLow">@color/superficie_baja</item>
+        <item name="colorSurfaceContainer">@color/superficie_media</item>
+        <item name="colorSurfaceContainerHigh">@color/superficie_alta</item>
+        <item name="colorSurfaceContainerHighest">@color/superficie_maxima</item>
+        <item name="colorSurfaceInverse">@color/superficie_inversa</item>
+        <item name="colorOnSurfaceInverse">@color/sobre_superficie_inversa</item>
+        <item name="colorOutline">@color/contorno</item>
+        <item name="colorOutlineVariant">@color/contorno_suave</item>
+
+        <item name="android:windowBackground">@color/superficie</item>
+
+        <item name="shapeAppearanceCornerSmall">@style/Forma.Trabajadera.Pequena</item>
+        <item name="shapeAppearanceCornerMedium">@style/Forma.Trabajadera.Mediana</item>
+        <item name="shapeAppearanceCornerLarge">@style/Forma.Trabajadera.Grande</item>
+
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Trabajadera.Dialogo</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.Trabajadera.Panel</item>
+        <item name="toolbarStyle">@style/Widget.Trabajadera.Barra</item>
+        <item name="snackbarStyle">@style/Widget.Trabajadera.Aviso</item>
+        <item name="popupMenuBackground">@drawable/fondo_menu</item>
+    </style>
+
+    <!-- Arranque: terciopelo con el emblema, sin esperas artificiales -->
+    <style name="Theme.Trabajadera.Arranque" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/terciopelo_bajo</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/emblema_arranque</item>
+        <item name="postSplashScreenTheme">@style/Theme.Trabajadera</item>
+    </style>
+
+    <style name="ThemeOverlay.Trabajadera.Dialogo" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="materialAlertDialogTitleTextStyle">@style/Texto.Trabajadera.TituloDialogo</item>
+    </style>
+
+    <style name="ThemeOverlay.Trabajadera.Panel" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.Trabajadera.Panel</item>
+        <!-- El panel sube con el teclado en lugar de quedar tapado -->
+        <item name="android:windowSoftInputMode">adjustResize</item>
+        <!-- Con la navegación de tres botones, el panel llega hasta abajo sin una franja gris -->
+        <item name="android:enforceNavigationBarContrast" tools:targetApi="29">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">@bool/barras_claras</item>
+    </style>
+</resources>

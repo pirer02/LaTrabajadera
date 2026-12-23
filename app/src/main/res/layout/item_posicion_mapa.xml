@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.Trabajadera.Puesto"
+    android:layout_width="64dp"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:importantForAccessibility="noHideDescendants"
+        android:minHeight="76dp"
+        android:orientation="vertical"
+        android:paddingHorizontal="2dp"
+        android:paddingVertical="6dp">
+
+        <!-- Patero, costero, fijador o corriente -->
+        <TextView
+            android:id="@+id/rol"
+            style="@style/Widget.Trabajadera.TextoPuesto"
+            android:layout_height="14dp"
+            android:layout_marginBottom="2dp"
+            android:alpha="0.75"
+            android:textAllCaps="true"
+            android:letterSpacing="0.04"
+            app:autoSizeMaxTextSize="9dp"
+            app:autoSizeMinTextSize="7dp"
+            tools:text="Corriente" />
+
+        <TextView
+            android:id="@+id/nombre"
+            style="@style/Widget.Trabajadera.TextoPuesto"
+            android:textStyle="bold"
+            tools:text="Francisco" />
+
+        <TextView
+            android:id="@+id/apellido"
+            style="@style/Widget.Trabajadera.TextoPuesto"
+            tools:text="Fernández" />
+
+        <TextView
+            android:id="@+id/altura"
+            style="@style/Widget.Trabajadera.TextoPuesto"
+            android:layout_marginTop="4dp"
+            android:textStyle="bold"
+            tools:text="176,5" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

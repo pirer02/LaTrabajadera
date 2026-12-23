@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lo único que la app deja leer a otras apps: lo que el capataz decide enviar -->
+<paths>
+    <cache-path
+        name="compartir"
+        path="compartir/" />
+</paths>

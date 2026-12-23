@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- El sistema recorta el icono de arranque a un círculo: dejamos margen para que entre entero -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/emblema"
+    android:inset="20%" />

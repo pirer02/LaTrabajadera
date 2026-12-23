@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".PasarLista.FragEditarPaso">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/barra"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:navigationContentDescription="@string/atras"
+        app:navigationIcon="@drawable/ic_atras"
+        app:title="@string/pasar_lista"
+        tools:subtitle="Cuadrilla 1" />
+
+    <LinearLayout
+        android:id="@+id/cuerpo"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <com.example.trabajadera.util.ColumnaCentrada
+            android:id="@+id/cabecera"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:maxWidth="@dimen/ancho_maximo_contenido"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/margen"
+            android:visibility="gone"
+            tools:visibility="visible">
+
+            <LinearLayout
+                android:id="@+id/recuento"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <com.example.trabajadera.util.FilaAdaptable
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/presentes"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:accessibilityLiveRegion="polite"
+                            android:textAppearance="@style/Texto.Trabajadera.TituloTarjeta"
+                            tools:text="Presentes: 23 de 40" />
+
+                        <TextView
+                            android:id="@+id/faltan"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="?attr/textAppearanceBodySmall"
+                            android:textColor="?attr/colorOnSurfaceVariant"
+                            tools:text="Faltan 12 para llenar el paso" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content">
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/botonTodos"
+                            style="@style/Widget.Trabajadera.Boton.Texto"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/todos" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/botonNinguno"
+                            style="@style/Widget.Trabajadera.Boton.Texto"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/ninguno" />
+                    </LinearLayout>
+                </com.example.trabajadera.util.FilaAdaptable>
+
+                <com.google.android.material.progressindicator.LinearProgressIndicator
+                    android:id="@+id/progreso"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:importantForAccessibility="no"
+                    app:trackCornerRadius="4dp"
+                    app:trackThickness="8dp"
+                    tools:progress="60" />
+            </LinearLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/buscador"
+                style="@style/Widget.Trabajadera.Campo.Buscador"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="4dp">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/busqueda"
+                    style="@style/Widget.Trabajadera.Entrada.Busqueda"
+                    android:hint="@string/buscar_costalero" />
+            </com.google.android.material.textfield.TextInputLayout>
+        </com.example.trabajadera.util.ColumnaCentrada>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <com.example.trabajadera.util.ColumnaCentrada
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="center_horizontal"
+                android:maxWidth="@dimen/ancho_maximo_contenido">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/lista"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:clipToPadding="false"
+                    android:paddingHorizontal="@dimen/margen"
+                    android:paddingVertical="4dp"
+                    app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                    tools:listitem="@layout/item_costalero_editar" />
+            </com.example.trabajadera.util.ColumnaCentrada>
+
+            <include
+                android:id="@+id/estado"
+                layout="@layout/vista_estado" />
+        </FrameLayout>
+
+        <com.example.trabajadera.util.ColumnaCentrada
+            android:id="@+id/barraInferior"
+            style="@style/Widget.Trabajadera.BarraInferior">
+
+            <LinearLayout
+                android:id="@+id/botones"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:visibility="gone"
+                tools:visibility="visible">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/botonAnadir"
+                    style="@style/Widget.Trabajadera.BotonEscalon"
+                    android:layout_marginEnd="12dp"
+                    android:contentDescription="@string/anadir_costalero"
+                    android:tooltipText="@string/anadir_costalero"
+                    app:icon="@drawable/ic_anadir_persona"
+                    tools:targetApi="26" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/botonGuardar"
+                    style="@style/Widget.Trabajadera.Boton"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/guardar_y_mapa"
+                    app:iconGravity="textStart" />
+            </LinearLayout>
+        </com.example.trabajadera.util.ColumnaCentrada>
+    </LinearLayout>
+
+    <!-- Anuncio para quien no tiene Premium; oculto si no toca. Separado de los botones de
+         encima para que no se pulse sin querer (AdMob lo penaliza) -->
+    <FrameLayout
+        android:id="@+id/anuncio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="?attr/colorSurfaceContainerLow"
+        android:visibility="gone" />
+</LinearLayout>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Terciopelo granate con el resplandor de la candelería detrás del emblema -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <gradient
+                android:angle="270"
+                android:endColor="@color/terciopelo_bajo"
+                android:startColor="@color/terciopelo_alto" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <gradient
+                android:centerX="0.5"
+                android:centerY="0.2"
+                android:endColor="@color/resplandor_fin"
+                android:gradientRadius="260dp"
+                android:startColor="@color/resplandor"
+                android:type="radial" />
+        </shape>
+    </item>
+</layer-list>

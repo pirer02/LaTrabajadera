@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Datos de una persona: los mismos al darla de alta que al corregirla -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/campoNombre"
+        style="@style/Widget.Trabajadera.Campo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:hint="@string/nombre">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/nombre"
+            style="@style/Widget.Trabajadera.Entrada.Nombre" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/campoApellidos"
+        style="@style/Widget.Trabajadera.Campo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="@string/apellidos">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/apellidos"
+            style="@style/Widget.Trabajadera.Entrada.Nombre" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Opcional: para avisarle por WhatsApp o SMS si falta a un ensayo -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/campoTelefono"
+        style="@style/Widget.Trabajadera.Campo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="@string/telefono_opcional"
+        app:startIconDrawable="@drawable/ic_mensaje">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/telefono"
+            style="@style/Widget.Trabajadera.Entrada"
+            android:importantForAutofill="no"
+            android:inputType="phone"
+            android:maxLength="24" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/campoAltura"
+        style="@style/Widget.Trabajadera.Campo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="@string/altura_cm"
+        app:suffixText="@string/cm">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/altura"
+            style="@style/Widget.Trabajadera.Entrada.Decimal" />
+    </com.google.android.material.textfield.TextInputLayout>
+</LinearLayout>

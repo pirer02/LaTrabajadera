@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- La suscripción Premium: qué da, cuánto cuesta y el botón para pagar con Google Play -->
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:paddingBottom="16dp">
+
+        <com.google.android.material.bottomsheet.BottomSheetDragHandleView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawablePadding="10dp"
+            android:gravity="center_vertical"
+            android:text="@string/premium_titulo"
+            android:textAppearance="@style/Texto.Trabajadera.Titulo"
+            app:drawableStartCompat="@drawable/ic_corona"
+            app:drawableTint="?attr/colorPrimary" />
+
+        <TextView
+            android:id="@+id/motivo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textAppearance="@style/Texto.Trabajadera.Cuerpo"
+            android:textColor="?attr/colorPrimary"
+            android:visibility="gone"
+            tools:text="Sin Premium puedes tener 2 pasos propios."
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/lema"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="@string/premium_lema"
+            android:textAppearance="@style/Texto.Trabajadera.Apoyo" />
+
+        <LinearLayout
+            android:id="@+id/ventajas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical" />
+
+        <!-- Quien ya es Premium -->
+        <LinearLayout
+            android:id="@+id/yaPremium"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/premium_activo"
+                android:textAppearance="@style/Texto.Trabajadera.Cuerpo" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/botonGestionar"
+                style="@style/Widget.Trabajadera.Boton.Secundario"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/premium_gestionar" />
+        </LinearLayout>
+
+        <!-- Quien aún no lo es -->
+        <LinearLayout
+            android:id="@+id/comprar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <com.google.android.material.progressindicator.CircularProgressIndicator
+                android:id="@+id/rueda"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginVertical="24dp"
+                android:indeterminate="true" />
+
+            <TextView
+                android:id="@+id/error"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:accessibilityLiveRegion="polite"
+                android:textAppearance="@style/Texto.Trabajadera.Apoyo"
+                android:textColor="?attr/colorError"
+                android:visibility="gone"
+                tools:text="Ahora no se puede conectar con Google Play." />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/botonReintentar"
+                style="@style/Widget.Trabajadera.Boton.Texto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/reintentar"
+                android:visibility="gone" />
+
+            <LinearLayout
+                android:id="@+id/planes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:orientation="vertical"
+                android:visibility="gone"
+                tools:visibility="visible">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/planAnual"
+                    style="@style/Widget.Trabajadera.Plan"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:checked="true">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:id="@+id/nombreAnual"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/premium_anual"
+                            android:textAppearance="@style/Texto.Trabajadera.TituloTarjeta" />
+
+                        <TextView
+                            android:id="@+id/precioAnual"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="@style/Texto.Trabajadera.Cuerpo"
+                            tools:text="14,99 € al año" />
+
+                        <TextView
+                            android:id="@+id/extraAnual"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="@style/Texto.Trabajadera.Apoyo"
+                            android:textColor="?attr/colorPrimary"
+                            tools:text="14 días gratis · Ahorras un 58 %" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/planMensual"
+                    style="@style/Widget.Trabajadera.Plan"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/premium_mensual"
+                            android:textAppearance="@style/Texto.Trabajadera.TituloTarjeta" />
+
+                        <TextView
+                            android:id="@+id/precioMensual"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="@style/Texto.Trabajadera.Cuerpo"
+                            tools:text="2,99 € al mes" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/botonSuscribir"
+                    style="@style/Widget.Trabajadera.Boton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    tools:text="Probar 14 días gratis" />
+
+                <TextView
+                    android:id="@+id/letraPequena"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:textAppearance="@style/Texto.Trabajadera.Apoyo"
+                    tools:text="@string/premium_letra_pequena" />
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/botonComprobar"
+                style="@style/Widget.Trabajadera.Boton.Texto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="4dp"
+                android:text="@string/premium_comprobar" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

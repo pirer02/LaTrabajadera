@@ -1,0 +1,41 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Claves y secretos (nunca subir)
+google-services.json
+GoogleService-Info.plist
+serviceAccount*.json
+*-firebase-adminsdk*.json
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+.env
+.env.*
+!*.example
+censura.txt
+
+# Identificadores de AdMob de la versión publicada
+monetizacion.properties
+
+# Configuración local del IDE
+.idea/
+
+# Documentos de negocio (privados)
+google-play/estudio-de-mercado.md
+google-play/monetizacion.md

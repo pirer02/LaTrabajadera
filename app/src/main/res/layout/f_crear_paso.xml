@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".CrearPaso.FragCrearPaso">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/barra"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:navigationContentDescription="@string/atras"
+        app:navigationIcon="@drawable/ic_atras"
+        tools:subtitle="Etapa 1 de 4"
+        tools:title="@string/crear_datos" />
+
+    <com.google.android.material.progressindicator.LinearProgressIndicator
+        android:id="@+id/progreso"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_marginHorizontal="@dimen/margen"
+        android:importantForAccessibility="no"
+        android:max="4"
+        app:trackCornerRadius="2dp"
+        app:trackThickness="4dp"
+        tools:progress="1" />
+
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/contenedorEtapas"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+</LinearLayout>

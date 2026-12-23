@@ -1,0 +1,13 @@
+# Copia este archivo como monetizacion.properties (no se sube a git) y pon los datos de tu cuenta de AdMob.
+# Solo se usan al publicar: mientras pruebas la app salen siempre los anuncios de prueba de Google.
+#
+# Identificador de la app en AdMob (Apps > La Trabajadera > Configuración de la app), con "~":
+admob.appId=
+# Identificador del bloque de anuncios de tipo Banner, con "/":
+admob.banner=
+# Identificador del bloque de anuncios de tipo Intersticial (a pantalla completa), con "/":
+admob.pantallaCompleta=
+# Identificador del bloque de anuncios de tipo Nativo avanzado (las tarjetas de las listas), con "/":
+admob.lista=
+# Identificador del bloque de anuncios de tipo Bonificado (el vídeo voluntario), con "/":
+admob.video=

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".CrearPaso.FragCrearPaso4">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <com.example.trabajadera.util.ColumnaCentrada
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:maxWidth="@dimen/ancho_maximo_contenido"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/margen"
+            android:paddingVertical="16dp">
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Trabajadera.Tarjeta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="20dp">
+
+                    <ImageView
+                        android:id="@+id/icono"
+                        android:layout_width="52dp"
+                        android:layout_height="52dp"
+                        android:background="@drawable/fondo_medallon"
+                        android:importantForAccessibility="no"
+                        android:padding="12dp"
+                        app:tint="@color/oro_claro"
+                        tools:src="@drawable/ic_corona" />
+
+                    <TextView
+                        android:id="@+id/nombre"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:textAppearance="@style/Texto.Trabajadera.TituloGrande"
+                        tools:text="Nuestra Señora de la Esperanza" />
+
+                    <TextView
+                        android:id="@+id/hermandad"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:textAppearance="@style/Texto.Trabajadera.Cuerpo"
+                        tools:text="La Macarena · Sevilla" />
+
+                    <TextView
+                        android:id="@+id/capataz"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:textAppearance="@style/Texto.Trabajadera.Apoyo"
+                        tools:text="Capataz: Antonio Santiago" />
+
+                    <TextView
+                        android:id="@+id/medidas"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:textAppearance="@style/Texto.Trabajadera.Apoyo"
+                        tools:text="Palio · 7 trabajaderas · 35 costaleros" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                style="@style/Widget.Trabajadera.TituloSeccion"
+                android:text="@string/cuadrillas" />
+
+            <LinearLayout
+                android:id="@+id/cuadrillas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/botonCuadrilla"
+                style="@style/Widget.Trabajadera.Boton.Tonal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/anadir_cuadrilla"
+                app:icon="@drawable/ic_anadir"
+                app:iconGravity="textStart" />
+        </com.example.trabajadera.util.ColumnaCentrada>
+    </androidx.core.widget.NestedScrollView>
+
+    <com.example.trabajadera.util.ColumnaCentrada
+        android:id="@+id/barraInferior"
+        style="@style/Widget.Trabajadera.BarraInferior">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/botonGuardar"
+            style="@style/Widget.Trabajadera.Boton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/guardar_paso"
+            app:iconGravity="textStart" />
+    </com.example.trabajadera.util.ColumnaCentrada>
+
+    <!-- Anuncio para quien no tiene Premium; oculto si no toca. Separado de los botones de
+         encima para que no se pulse sin querer (AdMob lo penaliza) -->
+    <FrameLayout
+        android:id="@+id/anuncio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="?attr/colorSurfaceContainerLow"
+        android:visibility="gone" />
+</LinearLayout>

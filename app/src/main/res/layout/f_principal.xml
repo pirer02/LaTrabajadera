@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".FragPrincipal">
+
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    android:layout_width="match_parent"
+    android:layout_height="0dp"
+    android:layout_weight="1">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/lista"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingHorizontal="@dimen/margen_lista"
+            android:paddingTop="10dp"
+            android:paddingBottom="96dp"
+            app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+            app:spanCount="@integer/columnas_pasos"
+            tools:listitem="@layout/item_paso" />
+
+        <include
+            android:id="@+id/estado"
+            layout="@layout/vista_estado" />
+    </FrameLayout>
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/cabecera"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/fondo_terciopelo"
+        app:elevation="0dp"
+        app:liftOnScroll="false">
+
+        <LinearLayout
+            android:id="@+id/saludoFila"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:minHeight="72dp"
+            android:paddingStart="@dimen/margen"
+            android:paddingTop="8dp"
+            android:paddingEnd="8dp"
+            android:paddingBottom="4dp"
+            app:layout_scrollFlags="scroll|enterAlways|snap">
+
+            <ImageView
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/emblema" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="12dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/saludo"
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:accessibilityHeading="true"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:textAppearance="@style/Texto.Trabajadera.TituloGrande"
+                    android:textColor="@color/oro_claro"
+                    tools:targetApi="28"
+                    tools:text="Hola, Manuel"
+                    android:gravity="center_vertical"
+                    app:autoSizeMaxTextSize="28sp"
+                    app:autoSizeMinTextSize="16sp"
+                    app:autoSizeTextType="uniform" />
+
+                <TextView
+                    android:id="@+id/resumen"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="2"
+                    android:text="@string/lema"
+                    android:textAppearance="?attr/textAppearanceBodyMedium"
+                    android:textColor="@color/oro_claro" />
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/botonUnirse"
+                style="@style/Widget.Trabajadera.BotonIcono"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:contentDescription="@string/unirse"
+                android:tooltipText="@string/unirse"
+                app:icon="@drawable/ic_unirse"
+                app:iconTint="@color/oro_claro"
+                tools:targetApi="26" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/botonAjustes"
+                style="@style/Widget.Trabajadera.BotonIcono"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:contentDescription="@string/ajustes"
+                android:tooltipText="@string/ajustes"
+                app:icon="@drawable/ic_ajustes"
+                app:iconTint="@color/oro_claro"
+                tools:targetApi="26" />
+        </LinearLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/buscador"
+            style="@style/Widget.Trabajadera.Campo.Buscador"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/margen"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="14dp"
+            app:boxBackgroundColor="?attr/colorSurface">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/busqueda"
+                style="@style/Widget.Trabajadera.Entrada.Busqueda"
+                android:hint="@string/buscar_paso" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView
+            android:id="@+id/avisoConexion"
+            style="@style/Widget.Trabajadera.AvisoConexion"
+            android:visibility="gone"
+            tools:visibility="visible" />
+
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/progreso"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:indeterminate="true"
+            android:visibility="gone"
+            app:indicatorColor="@color/oro"
+            app:trackColor="@color/terciopelo_bajo" />
+
+        <!-- Galón dorado del terciopelo -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="@color/oro" />
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+        android:id="@+id/botonNuevo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="16dp"
+        android:text="@string/nuevo_paso"
+        app:icon="@drawable/ic_anadir" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+    <!-- Anuncio para quien no tiene Premium; oculto si no toca. Separado de los botones de
+         encima para que no se pulse sin querer (AdMob lo penaliza) -->
+    <FrameLayout
+        android:id="@+id/anuncio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="?attr/colorSurfaceContainerLow"
+        android:visibility="gone" />
+</LinearLayout>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="24dp"
+        android:paddingBottom="16dp">
+
+        <com.google.android.material.bottomsheet.BottomSheetDragHandleView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/titulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/Texto.Trabajadera.Titulo"
+            tools:text="Juan Pérez" />
+
+        <include
+            android:id="@+id/datos"
+            layout="@layout/campos_costalero" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:baselineAligned="false">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/botonRestar"
+                style="@style/Widget.Trabajadera.BotonEscalon"
+                android:layout_marginTop="6dp"
+                android:contentDescription="@string/restar_medio"
+                app:icon="@drawable/ic_restar" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/campoValor"
+                style="@style/Widget.Trabajadera.Campo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="12dp"
+                android:layout_weight="1"
+                android:hint="@string/suplemento"
+                app:suffixText="@string/cm">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/valor"
+                    style="@style/Widget.Trabajadera.Entrada.Decimal"
+                    android:maxLength="5" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/botonSumar"
+                style="@style/Widget.Trabajadera.BotonEscalon"
+                android:layout_marginTop="6dp"
+                android:contentDescription="@string/sumar_medio"
+                app:icon="@drawable/ic_anadir" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/total"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:accessibilityLiveRegion="polite"
+            android:gravity="center"
+            android:textAppearance="?attr/textAppearanceTitleMedium"
+            android:textColor="?attr/colorPrimary"
+            tools:text="Altura total: 176,5 cm" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/botonGuardar"
+            style="@style/Widget.Trabajadera.Boton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/guardar" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

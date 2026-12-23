@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/raiz"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondo_terciopelo"
+    tools:context=".Inicio_Seguridad.MainActivity">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:paddingHorizontal="24dp"
+                android:paddingTop="@dimen/cabecera_acceso"
+                android:paddingBottom="@dimen/cabecera_acceso">
+
+                <ImageView
+                    android:layout_width="@dimen/emblema_acceso"
+                    android:layout_height="@dimen/emblema_acceso"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/emblema" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center"
+                    android:text="@string/app_name"
+                    android:textAppearance="@style/Texto.Trabajadera.Marca"
+                    android:textColor="@color/oro_claro" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="@string/lema"
+                    android:textAppearance="?attr/textAppearanceBodyLarge"
+                    android:textColor="@color/oro_claro" />
+            </LinearLayout>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                app:cardBackgroundColor="?attr/colorSurface"
+                app:cardElevation="0dp"
+                app:shapeAppearance="@style/Forma.Trabajadera.Hoja"
+                app:strokeWidth="0dp">
+
+                <com.example.trabajadera.util.ColumnaCentrada
+                    android:id="@+id/formulario"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:maxWidth="@dimen/ancho_maximo_formulario"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="24dp"
+                    android:paddingTop="28dp"
+                    android:paddingBottom="16dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:accessibilityHeading="true"
+                        android:text="@string/entrar"
+                        android:textAppearance="@style/Texto.Trabajadera.TituloGrande"
+                        tools:targetApi="28" />
+
+                    <TextView
+                        android:id="@+id/explicacion"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="@string/entrar_texto"
+                        android:textAppearance="@style/Texto.Trabajadera.Cuerpo" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/botonGoogle"
+                        style="@style/Widget.Trabajadera.Boton.Secundario"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="24dp"
+                        android:text="@string/continuar_con_google"
+                        android:textColor="?attr/colorOnSurface"
+                        app:icon="@drawable/ic_google"
+                        app:iconGravity="textStart"
+                        app:iconPadding="12dp"
+                        app:iconSize="20dp"
+                        app:iconTint="@null" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="24dp"
+                        android:drawablePadding="12dp"
+                        android:gravity="center_vertical"
+                        android:text="@string/entrar_privacidad"
+                        android:textAppearance="@style/Texto.Trabajadera.Apoyo"
+                        app:drawableStartCompat="@drawable/ic_escudo"
+                        app:drawableTint="?attr/colorPrimary" />
+                </com.example.trabajadera.util.ColumnaCentrada>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</FrameLayout>

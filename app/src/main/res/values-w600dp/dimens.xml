@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="margen">24dp</dimen>
+    <dimen name="margen_lista">18dp</dimen>
+    <integer name="columnas_pasos">2</integer>
+</resources>

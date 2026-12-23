@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="terciopelo_alto">#4A1220</color>
+    <color name="terciopelo_bajo">#1A0509</color>
+    <color name="resplandor">#33DDB337</color>
+
+    <color name="primario">#EBC34A</color>
+    <color name="sobre_primario">#3C2F00</color>
+    <color name="primario_contenedor">#DDB337</color>
+    <color name="sobre_primario_contenedor">#271C00</color>
+    <color name="secundario">#D8C69E</color>
+    <color name="sobre_secundario">#3A2F12</color>
+    <color name="secundario_contenedor">#4D4223</color>
+    <color name="sobre_secundario_contenedor">#F5E3B6</color>
+    <color name="terciario">#FFB2BD</color>
+    <color name="sobre_terciario">#550D20</color>
+    <color name="terciario_contenedor">#6E1E32</color>
+    <color name="sobre_terciario_contenedor">#FFD9DD</color>
+    <color name="error">#F2B8B5</color>
+    <color name="sobre_error">#601410</color>
+    <color name="error_contenedor">#8C1D18</color>
+    <color name="sobre_error_contenedor">#F9DEDC</color>
+
+    <color name="superficie">#15120C</color>
+    <color name="sobre_superficie">#EAE2D4</color>
+    <color name="superficie_variante">#4C4637</color>
+    <color name="sobre_superficie_variante">#D0C6B2</color>
+    <color name="superficie_minima">#0F0D07</color>
+    <color name="superficie_baja">#1D1A13</color>
+    <color name="superficie_media">#221E17</color>
+    <color name="superficie_alta">#2C2921</color>
+    <color name="superficie_maxima">#37332B</color>
+    <color name="contorno">#9A917E</color>
+    <color name="contorno_suave">#4C4637</color>
+    <color name="superficie_inversa">#EAE2D4</color>
+    <color name="sobre_superficie_inversa">#343027</color>
+    <color name="primario_inverso">#735A00</color>
+</resources>

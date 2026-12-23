@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sin estado propio: hay varios iguales en la pantalla y cada uno recuperaría el texto de otro -->
+<com.google.android.material.textfield.TextInputLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.Trabajadera.Campo"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="8dp"
+    android:hint="@string/nombre_cuadrilla"
+    android:saveEnabled="false"
+    app:endIconDrawable="@drawable/ic_borrar"
+    app:endIconMode="custom">
+
+    <com.google.android.material.textfield.TextInputEditText
+        style="@style/Widget.Trabajadera.Entrada.Nombre"
+        android:imeOptions="actionDone"
+        android:saveEnabled="false"
+        tools:text="Cuadrilla 1" />
+</com.google.android.material.textfield.TextInputLayout>

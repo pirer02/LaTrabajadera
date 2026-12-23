@@ -1,0 +1,88 @@
+rules_version = '2';
+
+// Cada capataz solo puede leer y escribir lo suyo y los pasos que otro le ha compartido.
+// Lo que no aparece aquí está cerrado: Firestore lo deniega por defecto.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function esSuyo(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    function rutaPaso(uid, paso) {
+      return /databases/$(database)/documents/usuarios/$(uid)/pasos/$(paso);
+    }
+
+    // Se ha unido al paso con un código: tiene su ficha en "miembros".
+    function esMiembro(uid, paso) {
+      return request.auth != null
+        && exists(/databases/$(database)/documents/usuarios/$(uid)/pasos/$(paso)/miembros/$(request.auth.uid));
+    }
+
+    function puedeVer(uid, paso) {
+      return esSuyo(uid) || esMiembro(uid, paso);
+    }
+
+    // El código existe, es de este paso y no ha caducado.
+    function invitacionValida(uid, paso, codigo) {
+      let invitacion = get(/databases/$(database)/documents/invitaciones/$(codigo)).data;
+      return invitacion.propietario == uid && invitacion.paso == paso && invitacion.caduca > request.time;
+    }
+
+    function textoCorto(valor, maximo) {
+      return valor is string && valor.size() <= maximo;
+    }
+
+    // Ficha del capataz. Falta "list" a propósito: nadie puede recorrer los usuarios registrados.
+    match /usuarios/{uid} {
+      allow get, create, update, delete: if esSuyo(uid);
+
+      // Los pasos que otros le han compartido: solo una referencia, los datos siguen en la cuenta del dueño.
+      match /compartidos/{compartido} {
+        allow read, write: if esSuyo(uid);
+      }
+
+      match /pasos/{paso} {
+        allow read: if puedeVer(uid, paso);
+        allow create, delete: if esSuyo(uid);
+        // Con quien se comparte también puede cambiar los datos del paso y los relevos
+        allow update: if puedeVer(uid, paso);
+
+        // Quién se ha unido. Cada uno se apunta a sí mismo con un código válido; el dueño puede quitar
+        // a cualquiera y cada uno puede irse. Nadie apunta a otro.
+        match /miembros/{miembro} {
+          allow read: if puedeVer(uid, paso);
+          // También "update": quien vuelve con un código nuevo puede tener todavía su ficha de antes.
+          allow create, update: if request.auth != null && request.auth.uid == miembro && !esSuyo(uid)
+            && exists(rutaPaso(uid, paso))
+            && request.resource.data.keys().hasOnly(['codigo', 'nombre', 'desde'])
+            && request.resource.data.codigo is string
+            && textoCorto(request.resource.data.nombre, 100)
+            && invitacionValida(uid, paso, request.resource.data.codigo);
+          allow delete: if esSuyo(uid) || (request.auth != null && request.auth.uid == miembro);
+        }
+
+        // Cuadrillas, con sus costaleros y ensayos.
+        match /cuadrillas/{documento=**} {
+          allow read, write: if puedeVer(uid, paso);
+        }
+      }
+    }
+
+    // Códigos para compartir un paso. Se pueden leer de uno en uno sabiendo el código, pero no
+    // recorrer: así nadie puede ir probando hasta dar con los de otros.
+    match /invitaciones/{codigo} {
+      allow get: if request.auth != null;
+      allow list: if request.auth != null && resource.data.propietario == request.auth.uid;
+      allow create: if request.auth != null
+        && request.resource.data.keys().hasOnly(['propietario', 'propietarioNombre', 'paso', 'nombrePaso', 'caduca'])
+        && request.resource.data.propietario == request.auth.uid
+        && exists(rutaPaso(request.auth.uid, request.resource.data.paso))
+        && textoCorto(request.resource.data.propietarioNombre, 100)
+        && textoCorto(request.resource.data.nombrePaso, 200)
+        && request.resource.data.caduca is timestamp
+        && request.resource.data.caduca <= request.time + duration.value(8, 'd');
+      allow delete: if request.auth != null && resource.data.propietario == request.auth.uid;
+    }
+  }
+}

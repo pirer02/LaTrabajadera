@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- El día de la salida: el tramo que toca, el siguiente y los avisos de relevo -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".Relevos.FragSalida">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/barra"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:navigationContentDescription="@string/atras"
+        app:navigationIcon="@drawable/ic_atras"
+        app:title="@string/salida"
+        tools:subtitle="Nuestro Padre Jesús Cautivo" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/contenido"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false">
+
+            <com.example.trabajadera.util.ColumnaCentrada
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:maxWidth="@dimen/ancho_maximo_formulario"
+                android:orientation="vertical"
+                android:paddingHorizontal="@dimen/margen"
+                android:paddingBottom="24dp">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/tarjetaAhora"
+                    style="@style/Widget.Trabajadera.Tarjeta"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    app:cardBackgroundColor="?attr/colorPrimaryContainer">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="20dp">
+
+                        <TextView
+                            android:id="@+id/etiquetaAhora"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="?attr/textAppearanceLabelLarge"
+                            android:textColor="?attr/colorOnPrimaryContainer"
+                            tools:text="AHORA · TRAMO 3 DE 8" />
+
+                        <TextView
+                            android:id="@+id/lugarAhora"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:accessibilityHeading="true"
+                            android:textAppearance="?attr/textAppearanceHeadlineSmall"
+                            android:textColor="?attr/colorOnPrimaryContainer"
+                            tools:ignore="UnusedAttribute"
+                            tools:text="Plaza de la Campana" />
+
+                        <TextView
+                            android:id="@+id/cuadrillaAhora"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:drawablePadding="8dp"
+                            android:gravity="center_vertical"
+                            android:textAppearance="?attr/textAppearanceTitleMedium"
+                            android:textColor="?attr/colorOnPrimaryContainer"
+                            app:drawableStartCompat="@drawable/ic_grupo"
+                            app:drawableTint="?attr/colorOnPrimaryContainer"
+                            tools:text="Cuadrilla 2" />
+
+                        <TextView
+                            android:id="@+id/horaAhora"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:textAppearance="?attr/textAppearanceBodyMedium"
+                            android:textColor="?attr/colorOnPrimaryContainer"
+                            tools:text="Desde las 19:30" />
+
+                        <TextView
+                            android:id="@+id/notaAhora"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:textAppearance="?attr/textAppearanceBodyMedium"
+                            android:textColor="?attr/colorOnPrimaryContainer"
+                            tools:text="Ojo con el bordillo al girar" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/tarjetaSiguiente"
+                    style="@style/Widget.Trabajadera.Tarjeta"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="20dp">
+
+                        <TextView
+                            android:id="@+id/etiquetaSiguiente"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="?attr/textAppearanceLabelLarge"
+                            android:textColor="?attr/colorOnSurfaceVariant"
+                            tools:text="SIGUIENTE · TRAMO 4" />
+
+                        <TextView
+                            android:id="@+id/lugarSiguiente"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:textAppearance="?attr/textAppearanceTitleLarge"
+                            android:textColor="?attr/colorOnSurface"
+                            tools:text="Campana a Sierpes" />
+
+                        <TextView
+                            android:id="@+id/cuadrillaSiguiente"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:drawablePadding="8dp"
+                            android:gravity="center_vertical"
+                            android:textAppearance="?attr/textAppearanceTitleSmall"
+                            android:textColor="?attr/colorPrimary"
+                            app:drawableStartCompat="@drawable/ic_grupo_pequeno"
+                            app:drawableTint="?attr/colorPrimary"
+                            tools:text="Cuadrilla 3" />
+
+                        <TextView
+                            android:id="@+id/cuentaAtras"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:textAppearance="?attr/textAppearanceTitleMedium"
+                            android:textColor="?attr/colorOnSurface"
+                            tools:text="A las 20:15 · dentro de 12 min" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/botonAnterior"
+                        style="@style/Widget.Trabajadera.Boton.Secundario"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/salida_anterior"
+                        app:icon="@drawable/ic_atras" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/botonSiguiente"
+                        style="@style/Widget.Trabajadera.Boton.Tonal"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:layout_weight="1"
+                        android:text="@string/salida_siguiente_boton"
+                        app:icon="@drawable/ic_adelante"
+                        app:iconGravity="end" />
+                </LinearLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/botonSeguirHora"
+                    style="@style/Widget.Trabajadera.Boton.Texto"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:text="@string/salida_seguir_hora"
+                    android:visibility="gone"
+                    app:icon="@drawable/ic_reloj"
+                    tools:visibility="visible" />
+
+                <TextView
+                    android:id="@+id/sinHoras"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:paddingHorizontal="4dp"
+                    android:text="@string/salida_sin_horas"
+                    android:textAppearance="@style/Texto.Trabajadera.Apoyo"
+                    android:visibility="gone" />
+
+                <TextView
+                    style="@style/Widget.Trabajadera.TituloSeccion"
+                    android:text="@string/salida_avisos" />
+
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/Widget.Trabajadera.Tarjeta"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <com.google.android.material.materialswitch.MaterialSwitch
+                            android:id="@+id/interruptorAvisos"
+                            style="@style/Widget.Trabajadera.Interruptor"
+                            android:drawableStart="@drawable/ic_aviso"
+                            android:text="@string/salida_avisar" />
+
+                        <LinearLayout
+                            android:id="@+id/opcionesAvisos"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:paddingStart="16dp"
+                            android:paddingEnd="16dp"
+                            android:paddingBottom="12dp">
+
+                            <com.google.android.material.button.MaterialButtonToggleGroup
+                                android:id="@+id/minutos"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                app:selectionRequired="true"
+                                app:singleSelection="true">
+
+                                <com.google.android.material.button.MaterialButton
+                                    android:id="@+id/antes2"
+                                    style="@style/Widget.Trabajadera.BotonSegmento"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:text="@string/salida_2_min" />
+
+                                <com.google.android.material.button.MaterialButton
+                                    android:id="@+id/antes5"
+                                    style="@style/Widget.Trabajadera.BotonSegmento"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:text="@string/salida_5_min" />
+
+                                <com.google.android.material.button.MaterialButton
+                                    android:id="@+id/antes10"
+                                    style="@style/Widget.Trabajadera.BotonSegmento"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:text="@string/salida_10_min" />
+                            </com.google.android.material.button.MaterialButtonToggleGroup>
+
+                            <TextView
+                                android:id="@+id/resumenAvisos"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:accessibilityLiveRegion="polite"
+                                android:textAppearance="@style/Texto.Trabajadera.Apoyo"
+                                tools:text="Quedan 6 avisos, 5 minutos antes de cada relevo." />
+
+                            <LinearLayout
+                                android:id="@+id/avisoExactas"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="8dp"
+                                android:gravity="center_vertical"
+                                android:visibility="gone"
+                                tools:visibility="visible">
+
+                                <TextView
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:text="@string/salida_exactas"
+                                    android:textAppearance="@style/Texto.Trabajadera.Apoyo"
+                                    android:textColor="?attr/colorError" />
+
+                                <com.google.android.material.button.MaterialButton
+                                    android:id="@+id/botonPermitir"
+                                    style="@style/Widget.Trabajadera.Boton.Texto"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/salida_permitir" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </com.example.trabajadera.util.ColumnaCentrada>
+        </androidx.core.widget.NestedScrollView>
+
+        <include
+            android:id="@+id/estado"
+            layout="@layout/vista_estado" />
+    </FrameLayout>
+
+    <!-- Anuncio para quien no tiene Premium; oculto si no toca. Separado de los botones de
+         encima para que no se pulse sin querer (AdMob lo penaliza) -->
+    <FrameLayout
+        android:id="@+id/anuncio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="?attr/colorSurfaceContainerLow"
+        android:visibility="gone" />
+</LinearLayout>

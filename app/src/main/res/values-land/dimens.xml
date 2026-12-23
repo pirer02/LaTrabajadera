@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Con el teléfono tumbado hay poca altura: la cabecera del acceso se encoge -->
+<resources>
+    <dimen name="emblema_acceso">64dp</dimen>
+    <dimen name="cabecera_acceso">12dp</dimen>
+</resources>

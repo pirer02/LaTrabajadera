@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sustituye a la lista mientras carga, si está vacía o si ha fallado -->
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:visibility="gone"
+    tools:visibility="visible">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <com.google.android.material.progressindicator.CircularProgressIndicator
+            android:id="@+id/ruedaEstado"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:contentDescription="@string/cargando"
+            android:indeterminate="true"
+            android:visibility="invisible"
+            app:showDelay="300" />
+
+        <com.example.trabajadera.util.ColumnaCentrada
+            android:id="@+id/mensajeEstado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center_horizontal"
+            android:maxWidth="@dimen/ancho_maximo_formulario"
+            android:orientation="vertical"
+            android:paddingHorizontal="32dp"
+            android:paddingTop="24dp"
+            android:paddingBottom="96dp">
+
+            <ImageView
+                android:id="@+id/iconoEstado"
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:background="@drawable/fondo_medallon"
+                android:importantForAccessibility="no"
+                android:padding="18dp"
+                app:tint="@color/oro_claro"
+                tools:src="@drawable/ic_grupo" />
+
+            <TextView
+                android:id="@+id/tituloEstado"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:gravity="center"
+                android:textAppearance="@style/Texto.Trabajadera.Titulo"
+                tools:text="@string/pasos_vacio_titulo" />
+
+            <TextView
+                android:id="@+id/textoEstado"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center"
+                android:textAppearance="@style/Texto.Trabajadera.Apoyo"
+                tools:text="@string/pasos_vacio_texto" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/botonEstado"
+                style="@style/Widget.Trabajadera.Boton.Tonal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                tools:text="@string/reintentar" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/botonEstado2"
+                style="@style/Widget.Trabajadera.Boton.Texto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:visibility="gone"
+                tools:text="@string/unirse" />
+        </com.example.trabajadera.util.ColumnaCentrada>
+    </FrameLayout>
+</androidx.core.widget.NestedScrollView>

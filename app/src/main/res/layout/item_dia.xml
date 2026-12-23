@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Un día de la semana del recordatorio: siete iguales que se reparten el ancho -->
+<com.google.android.material.button.MaterialButton xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Widget.Trabajadera.BotonSegmento"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:layout_weight="1"
+    android:minWidth="0dp"
+    android:paddingStart="0dp"
+    android:paddingEnd="0dp"
+    android:textSize="14sp" />

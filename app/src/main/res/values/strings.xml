@@ -1,0 +1,562 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">La Trabajadera</string>
+
+    <!-- ===== Comunes ===== -->
+    <string name="atras">Atrás</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="continuar">Continuar</string>
+    <string name="guardar">Guardar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="eliminar_a">Eliminar: %1$s</string>
+    <string name="editar">Editar</string>
+    <string name="editar_a">Editar a %1$s</string>
+    <string name="deshacer">Deshacer</string>
+    <string name="descartar">Descartar</string>
+    <string name="reintentar">Reintentar</string>
+    <string name="mas_opciones">Más opciones</string>
+    <string name="cargando">Cargando…</string>
+    <string name="descartar_titulo">¿Descartar los cambios?</string>
+    <string name="descartar_texto">Has hecho cambios que todavía no están guardados.</string>
+    <string name="cambios_guardados">Cambios guardados</string>
+    <string name="dos_datos">%1$s · %2$s</string>
+
+    <!-- ===== Errores ===== -->
+    <string name="error_general">Algo ha fallado. Inténtalo de nuevo.</string>
+    <string name="error_sin_conexion">No hay conexión a internet. Compruébala e inténtalo de nuevo.</string>
+    <string name="error_necesita_conexion">Para eliminar hace falta conexión a internet.</string>
+    <string name="error_sin_datos_guardados">Sin conexión, y estos datos todavía no están guardados en el teléfono.</string>
+    <string name="error_paso_borrado">Este paso ya no existe.</string>
+    <string name="error_permiso">No tienes permiso para ver o cambiar estos datos. Si el paso es de otro capataz, puede que te haya quitado el acceso.</string>
+    <string name="error_sesion_caducada">La sesión ha caducado. Vuelve a entrar.</string>
+    <string name="error_demasiados_intentos">Demasiados intentos seguidos. Espera unos minutos y vuelve a probar.</string>
+    <string name="error_credenciales">El correo o la contraseña no son correctos.</string>
+    <string name="error_correo_en_uso">Esa cuenta ya la usa otra persona en La Trabajadera.</string>
+    <string name="error_cuenta_con_otro_acceso">Este correo ya tiene una cuenta antigua creada con contraseña. Escribe a trabajaderaoficial2025@gmail.com y te ayudaremos a recuperarla.</string>
+    <string name="error_otra_cuenta">Esa no es la cuenta con la que entraste. Elige la misma.</string>
+    <string name="error_contrasenia_vacia">Escribe tu contraseña</string>
+    <string name="error_campo_vacio">Rellena este campo</string>
+    <string name="error_campo_largo">Como mucho 60 caracteres</string>
+    <string name="error_altura">Escribe la altura en cm, por ejemplo 175</string>
+    <string name="error_trabajaderas">Entre 1 y 8</string>
+    <string name="error_costaleros">Entre 1 y 100</string>
+    <string name="error_suplemento">Entre 0 y 15 cm</string>
+    <string name="error_google_sin_cuenta">No hay ninguna cuenta de Google en este teléfono. Añádela en los ajustes del teléfono.</string>
+    <string name="error_google_no_disponible">Este teléfono no permite entrar con Google.</string>
+
+    <!-- ===== Acceso ===== -->
+    <string name="lema">Tu cuadrilla, bien igualada</string>
+    <string name="contrasenia">Contraseña</string>
+    <string name="continuar_con_google">Continuar con Google</string>
+    <string name="entrar">Entrar</string>
+    <string name="entrar_texto">Usa tu cuenta de Google. Si es la primera vez, tu cuenta se crea sola.</string>
+    <string name="entrar_privacidad">La app solo recibe tu nombre y tu correo, y nunca publica nada en tu nombre.</string>
+
+    <!-- ===== Inicio ===== -->
+    <string name="saludo">Hola, %1$s</string>
+    <string name="ajustes">Ajustes</string>
+    <string name="buscar_paso">Buscar por paso, hermandad, ciudad…</string>
+    <string name="nuevo_paso">Nuevo paso</string>
+    <string name="capataz_de">Capataz: %1$s</string>
+    <string name="pasos_vacio_titulo">Aún no tienes pasos</string>
+    <string name="pasos_vacio_texto">Crea el primero con su cuadrilla y empieza a pasar lista en los ensayos.</string>
+    <string name="sin_resultados_titulo">Sin resultados</string>
+    <string name="sin_resultados_texto">Nada coincide con «%1$s».</string>
+    <string name="pasos_error_titulo">No hemos podido cargar tus pasos</string>
+    <string name="sin_conexion_aviso">Sin conexión: los cambios se subirán al recuperarla</string>
+    <string name="eliminar_paso_titulo">¿Eliminar este paso?</string>
+    <string name="eliminar_paso_texto">Se borrará «%1$s» con todas sus cuadrillas, sus costaleros y el historial de ensayos. No se puede deshacer.</string>
+    <string name="paso_eliminado">Paso eliminado</string>
+    <string name="elegir_cuadrilla">¿Qué cuadrilla?</string>
+    <string name="paso_sin_cuadrillas">Este paso no tiene ninguna cuadrilla. Añádele una desde Editar.</string>
+    <string name="ver_mapa">Ver el mapa</string>
+    <plurals name="trabajaderas">
+        <item quantity="one">%1$d trabajadera</item>
+        <item quantity="other">%1$d trabajaderas</item>
+    </plurals>
+    <plurals name="costaleros">
+        <item quantity="one">%1$d costalero</item>
+        <item quantity="other">%1$d costaleros</item>
+    </plurals>
+    <plurals name="tus_pasos">
+        <item quantity="one">Llevas %1$d paso</item>
+        <item quantity="other">Llevas %1$d pasos</item>
+    </plurals>
+
+    <!-- ===== Ajustes ===== -->
+    <string name="en_este_telefono">En este teléfono</string>
+    <string name="recordatorio">Recordar los días de ensayo</string>
+    <string name="recordatorio_resumen">Te avisará %1$s, en la hora antes del ensayo de las %2$s.</string>
+    <string name="recordatorio_sin_dias">Elige al menos un día.</string>
+    <string name="recordatorio_hora">Hora del ensayo</string>
+    <string name="recordatorio_y">%1$s y %2$s</string>
+    <string name="recordatorio_todos">todos los días</string>
+    <string name="recordatorio_titulo">Hoy hay ensayo</string>
+    <string name="recordatorio_texto">A las %1$s. Toca para abrir La Trabajadera y pasar lista.</string>
+    <string name="recordatorio_canal">Días de ensayo</string>
+    <string name="recordatorio_canal_texto">El aviso de los días de ensayo que eliges en Ajustes.</string>
+    <string name="recordatorio_sin_permiso">Para avisarte, permite las notificaciones de La Trabajadera en los ajustes del teléfono.</string>
+    <string name="abrir_ajustes_telefono">Abrir ajustes</string>
+    <string-array name="dias_cortos">
+        <item>L</item><item>M</item><item>X</item><item>J</item><item>V</item><item>S</item><item>D</item>
+    </string-array>
+    <string-array name="dias_plural">
+        <item>los lunes</item><item>los martes</item><item>los miércoles</item><item>los jueves</item>
+        <item>los viernes</item><item>los sábados</item><item>los domingos</item>
+    </string-array>
+    <string-array name="dias_nombre">
+        <item>Lunes</item><item>Martes</item><item>Miércoles</item><item>Jueves</item>
+        <item>Viernes</item><item>Sábado</item><item>Domingo</item>
+    </string-array>
+    <string name="bloqueo">Bloquear con huella o PIN</string>
+    <string name="bloqueo_explicacion">Al abrir la app, o al volver tras un minuto fuera, pedirá la huella o el bloqueo del teléfono.</string>
+    <string name="bloqueo_no_disponible">Para usarlo, pon antes un PIN, patrón o huella en los ajustes del teléfono.</string>
+    <string name="bloqueo_titulo">Desbloquear La Trabajadera</string>
+    <string name="bloqueo_texto">Usa tu huella o el bloqueo del teléfono</string>
+    <string name="bloqueo_velo_titulo">La Trabajadera está bloqueada</string>
+    <string name="bloqueo_velo_texto">Los datos de tu cuadrilla están protegidos.</string>
+    <string name="desbloquear">Desbloquear</string>
+    <string name="cuenta">Cuenta</string>
+    <string name="acceso_google">Acceso con Google</string>
+    <string name="acceso_correo">Acceso con correo y contraseña</string>
+    <string name="acceso_sin_google">Sin acceso con Google</string>
+    <string name="unir_titulo">Une tu cuenta a Google</string>
+    <string name="unir_texto">Tu cuenta no está unida a Google, que ahora es la única forma de entrar. Únela antes de cerrar la sesión, o no podrás volver a entrar en tus pasos.</string>
+    <string name="unir_con_google">Unir con Google</string>
+    <string name="cuenta_unida">Listo. Ya puedes entrar también con esa cuenta.</string>
+    <string name="privacidad">Privacidad</string>
+    <string name="privacidad_texto">Los datos de tus costaleros solo se ven desde tu cuenta y desde las de quienes tengan el código de un paso que compartas. Al cerrar la sesión también se borran de este teléfono.</string>
+    <string name="cerrar_sesion">Cerrar sesión</string>
+    <string name="cerrar_sesion_titulo">¿Cerrar la sesión?</string>
+    <string name="cerrar_sesion_texto">Tus datos seguirán guardados en tu cuenta.</string>
+    <string name="cerrar_sesion_pendiente">Hay cambios que aún no se han podido subir. Si cierras la sesión ahora, se perderán.</string>
+    <string name="cerrar_igualmente">Cerrar y perderlos</string>
+    <string name="cerrar_sesion_sin_acceso">Tu cuenta no está unida a Google, que ahora es la única forma de entrar. Si cierras la sesión sin unirla antes, no podrás volver a entrar en tus datos.</string>
+    <string name="cerrar_igualmente_sesion">Cerrar igualmente</string>
+    <string name="eliminar_cuenta">Eliminar la cuenta</string>
+    <string name="eliminar_cuenta_texto">Se borrarán para siempre tu cuenta y todos tus pasos, cuadrillas, costaleros y ensayos. No hay forma de recuperarlos.</string>
+    <string name="eliminar_cuenta_contrasenia">Escribe tu contraseña para confirmarlo.</string>
+    <string name="eliminar_cuenta_google">Confírmalo entrando otra vez con tu cuenta de Google.</string>
+    <string name="eliminar_cuenta_boton">Eliminar para siempre</string>
+    <string name="cuenta_eliminada">Cuenta eliminada</string>
+    <string name="version">Versión %1$s</string>
+
+    <!-- ===== Crear un paso ===== -->
+    <string name="crear_etapa">Etapa %1$d de 4</string>
+    <string name="crear_datos">Datos del paso</string>
+    <string name="crear_costaleros">Costaleros</string>
+    <string name="crear_mapa">Reparto</string>
+    <string name="crear_resumen">Resumen</string>
+    <string name="crear_descartar_titulo">¿Salir sin guardar el paso?</string>
+    <string name="crear_descartar_texto">Se perderá todo lo que has escrito.</string>
+    <string name="tipo_paso">Tipo de paso</string>
+    <string name="palio">Palio</string>
+    <string name="misterio">Misterio</string>
+    <string name="nombre_paso">Nombre del paso</string>
+    <string name="hermandad">Hermandad</string>
+    <string name="ciudad">Ciudad o pueblo</string>
+    <string name="capataz">Capataz</string>
+    <string name="numero_trabajaderas">Trabajaderas</string>
+    <string name="numero_trabajaderas_ayuda">De 1 a 8</string>
+    <string name="numero_costaleros">Máx. costaleros</string>
+    <string name="numero_costaleros_ayuda">De 1 a 100</string>
+
+    <string name="buscar_costalero">Buscar costalero</string>
+    <string name="anadir_costalero">Añadir costalero</string>
+    <string name="anadir">Añadir</string>
+    <string name="importar_costaleros">Importar de Excel</string>
+    <string name="importar_titulo">Importar costaleros</string>
+    <plurals name="importar_nuevos">
+        <item quantity="one">Se añadirá %1$d costalero:</item>
+        <item quantity="other">Se añadirán %1$d costaleros:</item>
+    </plurals>
+    <string name="importar_y_mas">%1$s y %2$d más.</string>
+    <plurals name="importar_fallos">
+        <item quantity="one">%1$d fila no se ha podido leer:</item>
+        <item quantity="other">%1$d filas no se han podido leer:</item>
+    </plurals>
+    <string name="importar_fila">· Fila %1$d: %2$s</string>
+    <string name="importar_mas_filas">· y %1$d más</string>
+    <string name="importar_sin_nombre">falta el nombre</string>
+    <string name="importar_sin_apellidos">faltan los apellidos</string>
+    <string name="importar_sin_altura">falta la altura</string>
+    <string name="importar_altura_rara">la altura no parece correcta (entre 100 y 250 cm)</string>
+    <string name="importar_nombre_largo">el nombre es demasiado largo</string>
+    <plurals name="importar_repetidos">
+        <item quantity="one">%1$d ya estaba en la lista.</item>
+        <item quantity="other">%1$d ya estaban en la lista.</item>
+    </plurals>
+    <plurals name="importar_sin_hueco">
+        <item quantity="one">%1$d no cabe: se ha llegado al máximo de costaleros.</item>
+        <item quantity="other">%1$d no caben: se ha llegado al máximo de costaleros.</item>
+    </plurals>
+    <plurals name="importados">
+        <item quantity="one">%1$d costalero añadido</item>
+        <item quantity="other">%1$d costaleros añadidos</item>
+    </plurals>
+    <string name="importar_nada">No se ha encontrado ningún costalero en el archivo. Tiene que tener el nombre, los apellidos y la altura de cada uno.</string>
+    <string name="importar_ya_estaban">Todos los costaleros del archivo ya están en la lista.</string>
+    <string name="importar_lleno">Ya no caben más costaleros.</string>
+    <string name="importar_excel_antiguo">Ese Excel es de un formato antiguo (.xls). Ábrelo y guárdalo como .xlsx o .csv.</string>
+    <string name="importar_formato">Ese archivo no es un Excel (.xlsx) ni un CSV.</string>
+    <string name="importar_grande">El archivo es demasiado grande para ser una lista de costaleros.</string>
+    <string name="importar_error">No se ha podido abrir el archivo.</string>
+    <string name="importar_sin_app">No hay ninguna app para elegir archivos en este teléfono.</string>
+    <string name="anadidos_de">Costaleros: %1$d de %2$d</string>
+    <string name="costaleros_vacio_titulo">Añade a tu cuadrilla</string>
+    <string name="costaleros_vacio_texto">Solo hacen falta su nombre y su altura. Luego los colocaremos por altura debajo del paso.</string>
+    <string name="costaleros_falta_uno">Añade al menos un costalero para continuar</string>
+    <string name="costaleros_maximo">No caben más: el máximo de este paso es %1$d</string>
+    <string name="costaleros_de_mas">El máximo de este paso es %1$d. Quita a alguien o súbelo en la primera etapa.</string>
+    <string name="costalero_eliminado">%1$s eliminado</string>
+    <string name="nombre">Nombre</string>
+    <string name="apellidos">Apellidos</string>
+    <string name="altura_cm">Altura</string>
+    <string name="cm">cm</string>
+    <string name="guardar_y_otro">Guardar y añadir otro</string>
+    <string name="costalero_anadido">%1$s añadido</string>
+
+    <string name="cuadrilla_n">Cuadrilla %1$d</string>
+    <string name="cuadrillas">Cuadrillas</string>
+    <string name="cuadrilla_vacia">Vacía: añade a su gente al pasar lista</string>
+    <string name="cuadrilla_colocados">%1$s, %2$s</string>
+    <plurals name="sin_puesto">
+        <item quantity="one">%1$d sin puesto</item>
+        <item quantity="other">%1$d sin puesto</item>
+    </plurals>
+    <string name="todos_con_puesto">todos con puesto</string>
+    <string name="anadir_cuadrilla">Añadir cuadrilla</string>
+    <string name="cuadrillas_maximo">Un paso puede tener hasta 3 cuadrillas</string>
+    <string name="quitar_cuadrilla">Quitar la cuadrilla %1$d</string>
+    <string name="guardar_paso">Guardar paso</string>
+    <string name="paso_guardado">Paso guardado</string>
+    <string name="guardado_pendiente">Guardado en el teléfono. Se subirá al recuperar la conexión.</string>
+
+    <!-- ===== Editar un paso ===== -->
+    <string name="editar_paso">Editar paso</string>
+    <string name="nombre_cuadrilla">Nombre de la cuadrilla</string>
+    <string name="eliminar_cuadrilla_titulo">¿Eliminar esta cuadrilla?</string>
+    <string name="eliminar_cuadrilla_texto">Se borrará «%1$s» con sus costaleros y su historial de ensayos. No se puede deshacer.</string>
+    <string name="cuadrilla_eliminada">Cuadrilla eliminada</string>
+
+    <!-- ===== Pasar lista ===== -->
+    <string name="pasar_lista">Pasar lista</string>
+    <string name="presentes_de">Presentes: %1$d de %2$d</string>
+    <plurals name="faltan">
+        <item quantity="one">Falta %1$d para llenar el paso</item>
+        <item quantity="other">Faltan %1$d para llenar el paso</item>
+    </plurals>
+    <string name="completo">El paso está completo</string>
+    <string name="sobran">%1$d más de los que caben</string>
+    <string name="todos">Todos</string>
+    <string name="ninguno">Ninguno</string>
+    <string name="guardar_y_mapa">Guardar y ver el mapa</string>
+    <string name="lista_vacia_titulo">Esta cuadrilla está vacía</string>
+    <string name="lista_vacia_texto">Añade a los costaleros y márcalos cuando lleguen al ensayo.</string>
+    <string name="lista_error_titulo">No hemos podido abrir la cuadrilla</string>
+    <string name="lista_guardada">Lista guardada</string>
+    <string name="lista_nueva">Lista nueva para hoy. La del %1$s está en el historial.</string>
+    <string name="ensayo_de_hoy">Ensayo de hoy</string>
+    <string name="ensayo_del">Ensayo del %1$s</string>
+    <string name="presente">Presente</string>
+    <string name="ausente">Ausente</string>
+    <string name="suplemento">Suplemento</string>
+    <string name="altura_con_suplemento">%1$s + %2$s = %3$s</string>
+    <string name="altura_total">Altura total: %1$s</string>
+    <string name="sumar_medio">Sumar medio centímetro</string>
+    <string name="restar_medio">Restar medio centímetro</string>
+
+    <!-- ===== Compartir un paso ===== -->
+    <string name="compartir_paso">Compartir</string>
+    <string name="compartir_titulo">Compartir «%1$s»</string>
+    <string name="compartir_explicacion">Con un código, tu segundo capataz o tus auxiliares podrán ver este paso en su teléfono, pasar lista, mover el mapa y ver el historial. Los datos siguen siendo tuyos: si borras el paso, dejan de verlo.</string>
+    <string name="compartir_crear_codigo">Crear un código</string>
+    <string name="compartir_codigo_caduca">Caduca el %1$s. Vale para varias personas.</string>
+    <string name="compartir_enviar_codigo">Enviar el código</string>
+    <string name="compartir_mensaje">Te invito a ver el paso «%1$s» en La Trabajadera. Abre la app, toca «Unirme con un código» y escribe: %2$s (vale hasta el %3$s).</string>
+    <string name="compartir_con_quien">Lo ven también</string>
+    <string name="compartir_nadie">Todavía no lo ve nadie más.</string>
+    <string name="compartir_quitar">Quitar</string>
+    <string name="compartir_quitar_desc">Quitar a %1$s</string>
+    <string name="compartir_quitado">%1$s ya no verá este paso</string>
+    <string name="compartir_solo_dueno">Solo quien creó el paso puede compartirlo.</string>
+    <string name="compartido_por">De %1$s</string>
+    <string name="compartido">Compartido</string>
+    <string name="dejar_de_ver">Dejar de verlo</string>
+    <string name="dejar_pregunta">¿Dejar de ver este paso?</string>
+    <string name="dejar_texto">«%1$s» desaparecerá de tu lista. Para volver a verlo necesitarás otro código de %2$s.</string>
+    <string name="dejado">Ya no ves ese paso</string>
+    <string name="sin_nombre">Sin nombre</string>
+    <string name="unirse">Unirme con un código</string>
+    <string name="unirse_texto">Escribe el código que te ha enviado el capataz del paso.</string>
+    <string name="unirse_codigo">Código</string>
+    <string name="unirse_buscar">Buscar</string>
+    <string name="unirse_encontrado">«%1$s», de %2$s</string>
+    <string name="unirse_confirmar">Unirme</string>
+    <string name="unirse_hecho">Ya ves «%1$s»</string>
+    <string name="invitacion_mal_escrita">El código tiene 8 letras y números.</string>
+    <string name="invitacion_no_existe">Ese código no existe. Revísalo o pide otro.</string>
+    <string name="invitacion_caducada">Ese código ha caducado. Pide uno nuevo.</string>
+    <string name="invitacion_propia">Ese código es de un paso tuyo.</string>
+    <string name="invitacion_ya_unido">Ya ves ese paso.</string>
+
+    <!-- ===== Relevos ===== -->
+    <string name="relevos">Relevos</string>
+    <string name="relevos_error_titulo">No hemos podido abrir los relevos</string>
+    <string name="relevos_vacio_titulo">Aún no hay relevos</string>
+    <string name="relevos_vacio_texto">Apunta los tramos del recorrido y qué cuadrilla entra en cada uno, o quién releva a quién.</string>
+    <string name="relevos_texto_titulo">Relevos · %1$s</string>
+    <string name="anadir_tramo">Añadir tramo</string>
+    <string name="tramo_nuevo">Nuevo tramo</string>
+    <string name="tramo_n">Tramo %1$d</string>
+    <string name="tramo_lugar">Lugar o tramo</string>
+    <string name="tramo_lugar_ayuda">Por ejemplo: Salida, Plaza del Duque, Campana…</string>
+    <string name="tramo_hora">Hora</string>
+    <string name="tramo_hora_ayuda">Si quieres, por ejemplo 21:15</string>
+    <string name="tramo_cuadrilla">Cuadrilla que entra</string>
+    <string name="tramo_nota">Nota</string>
+    <string name="tramo_nota_ayuda">Si quieres: quién entra, quién sale, avisos…</string>
+    <string name="tramo_eliminado">Tramo eliminado</string>
+    <string name="tramo_mover">Mover el tramo %1$d</string>
+    <string name="tramo_subir">Subir el tramo</string>
+    <string name="tramo_bajar">Bajar el tramo</string>
+    <string name="compartir">Compartir</string>
+    <string name="compartir_mapa">Compartir el mapa</string>
+    <string name="mapa_archivo">Mapa %1$s · %2$s</string>
+    <string name="error_compartir">No se ha podido preparar el archivo. Inténtalo de nuevo.</string>
+
+    <!-- ===== Historial ===== -->
+    <string name="historial">Historial</string>
+    <string name="enviar_excel">Enviar en Excel</string>
+    <string name="excel_archivo">Asistencia %1$s · %2$s</string>
+    <string name="excel_hoja_asistencia">Asistencia</string>
+    <string name="excel_titulo">Asistencia · %1$s · %2$s</string>
+    <string name="excel_un_ensayo">1 ensayo, el %1$s</string>
+    <!-- Solo se usa con dos o más: el singular es excel_un_ensayo -->
+    <string name="excel_varios_ensayos" tools:ignore="PluralsCandidate">%1$d ensayos, del %2$s al %3$s</string>
+    <string name="excel_costalero">Costalero</string>
+    <string name="excel_vino">Vino</string>
+    <string name="excel_fecha">Fecha</string>
+    <string name="excel_dia">Día</string>
+    <string name="excel_vinieron">Vinieron</string>
+    <string name="excel_en_lista">En la lista</string>
+    <string name="excel_leyenda">%1$s vino · en blanco, faltó · %2$s aún no estaba en la cuadrilla</string>
+    <string name="historial_error_titulo">No hemos podido abrir el historial</string>
+    <string name="historial_vacio_titulo">Aún no hay ensayos</string>
+    <string name="historial_vacio_texto">Cada vez que guardes la lista quedará apuntado aquí quién vino ese día.</string>
+    <string name="historial_sin_conexion">Sin conexión: puede que falten ensayos</string>
+    <string name="ensayo">Ensayo</string>
+    <string name="ensayos">Ensayos</string>
+    <string name="anadir_ensayo">Añadir ensayo</string>
+    <string name="ensayo_elegir_fecha">Día del ensayo</string>
+    <string name="ensayo_cambiar_fecha">Cambiar la fecha</string>
+    <string name="ensayo_repetido">Ya hay otro ensayo el %1$s</string>
+    <string name="ensayo_marca_quien_vino">Marca a los que vinieron</string>
+    <string name="ensayo_asistencia">Vino el %1$s</string>
+    <string name="ensayo_guardado">Ensayo guardado</string>
+    <string name="ensayo_eliminado">Ensayo eliminado</string>
+    <string name="eliminar_ensayo_titulo">¿Eliminar este ensayo?</string>
+    <string name="eliminar_ensayo_texto">Se borrará la lista del %1$s y dejará de contar en la asistencia de cada uno.</string>
+    <string name="sin_ensayos">Todavía sin ensayos</string>
+    <string name="vino_a">Vino a %1$d de %2$d</string>
+    <plurals name="vinieron">
+        <item quantity="one">Vino %1$d de %2$d</item>
+        <item quantity="other">Vinieron %1$d de %2$d</item>
+    </plurals>
+    <plurals name="ensayos_desde">
+        <item quantity="one">%1$d ensayo, el %2$s</item>
+        <item quantity="other">%1$d ensayos desde el %2$s</item>
+    </plurals>
+    <plurals name="falto_ultimos">
+        <item quantity="one">faltó al último</item>
+        <item quantity="other">faltó a los %1$d últimos</item>
+    </plurals>
+    <plurals name="falto_a">
+        <item quantity="one">Faltó a un ensayo</item>
+        <item quantity="other">Faltó a %1$d ensayos</item>
+    </plurals>
+
+    <!-- ===== Mapa ===== -->
+    <string name="mapa">Mapa</string>
+    <string name="mapa_ayuda">Toca a un costalero para ver sus datos o cambiarlo de puesto.</string>
+    <string name="mapa_delante">Delante</string>
+    <string name="mapa_trabajadera">%1$dª trabajadera</string>
+    <string name="mapa_libre">Libre</string>
+    <string name="mapa_puesto">Puesto %1$d · %2$dª trabajadera · %3$s</string>
+    <string name="mapa_toca_otro">Toca otro puesto para intercambiarlos.</string>
+    <string name="mapa_toca_destino">Toca el puesto que va a ocupar.</string>
+    <string name="mapa_cambiar_por">Cambiar por otro</string>
+    <string name="mapa_soltar">Dejar de seleccionar</string>
+    <string name="mapa_ordenar">Ordenar por altura</string>
+    <string name="mapa_ordenar_titulo">¿Ordenar por altura?</string>
+    <string name="mapa_ordenar_texto">Se colocará a todos de nuevo, los más altos delante, y se perderá el reparto actual.</string>
+    <string name="mapa_ordenar_si">Ordenar</string>
+    <string name="mapa_guardado">Mapa guardado</string>
+    <string name="mapa_ver_entero">Ver el mapa entero</string>
+    <string name="mapa_mover">Mover la %1$dª trabajadera</string>
+    <string name="mapa_mover_delante">Mover hacia delante</string>
+    <string name="mapa_mover_detras">Mover hacia atrás</string>
+    <string name="mapa_vacio_titulo">No hay nadie presente</string>
+    <string name="mapa_vacio_texto">Vuelve atrás y marca quién ha venido.</string>
+    <string name="mapa_elegir_fuera">Sin puesto</string>
+    <string name="mapa_elegir_quien_entra">Elige quién ocupa el puesto %1$d.</string>
+    <string name="mapa_elegir_primero">Elige a alguien y después toca el puesto que va a ocupar.</string>
+    <string name="mapa_desc_ocupado">Puesto %1$d, %4$s, %2$s, %3$s</string>
+    <string name="mapa_desc_libre">Puesto %1$d, %2$s, libre</string>
+    <string name="puesto_patero">Patero</string>
+    <string name="puesto_costero">Costero</string>
+    <string name="puesto_fijador">Fijador</string>
+    <string name="puesto_corriente">Corriente</string>
+
+    <!-- ===== Avisar a quien falta ===== -->
+    <string name="telefono_opcional">Teléfono (opcional)</string>
+    <string name="error_telefono">Escribe solo el número, con o sin prefijo: por ejemplo 612 345 678</string>
+    <string name="avisar_ausentes">Avisar a los que faltan</string>
+    <string name="avisar_texto">Toca WhatsApp o SMS: se abre el mensaje ya escrito y tú decides si lo envías.</string>
+    <string name="avisar_texto_sin_telefono">Toca WhatsApp o SMS: se abre el mensaje ya escrito y tú decides si lo envías. A quien no tenga teléfono se lo puedes poner en su ficha, con el lápiz.</string>
+    <string name="sin_telefono">Sin teléfono</string>
+    <string name="avisado">avisado</string>
+    <string name="avisar_whatsapp_a">Enviar un WhatsApp a %1$s</string>
+    <string name="avisar_sms_a">Enviar un SMS a %1$s</string>
+    <string name="whatsapp" translatable="false">WhatsApp</string>
+    <string name="sms">SMS</string>
+    <string name="mensaje_falta_hoy">Hola, %1$s. Hoy te hemos echado de menos en el ensayo de %2$s. ¿Va todo bien?</string>
+    <string name="mensaje_falta_dia">Hola, %1$s. El %3$s te echamos de menos en el ensayo de %2$s. ¿Va todo bien?</string>
+    <string name="error_sin_app_mensajes">No hay ninguna app en este teléfono para enviar ese mensaje.</string>
+    <string name="avisar_primero_marca">Marca primero a los que han venido: el aviso es para los demás.</string>
+    <string name="avisar_nadie_falta">Han venido todos: no hay nadie a quien avisar.</string>
+
+    <!-- ===== Citación ===== -->
+    <string name="citacion">Citar a ensayo</string>
+    <string name="citacion_dia">%1$s, %2$s</string>
+    <string name="citacion_elegir_dia">Día del ensayo</string>
+    <string name="citacion_hora">Hora del ensayo</string>
+    <string name="citacion_lugar">Lugar (casa hermandad, nave…)</string>
+    <string name="citacion_nota">Nota (opcional): traed costal y faja…</string>
+    <string name="citacion_asi_queda">Así quedará el mensaje</string>
+    <string name="citacion_enviar">Enviar al grupo</string>
+
+    <!-- ===== Faltas seguidas ===== -->
+    <plurals name="lleva_sin_venir">
+        <item quantity="one">Faltó al último ensayo</item>
+        <item quantity="other">Lleva %1$d ensayos seguidos sin venir</item>
+    </plurals>
+
+    <!-- ===== Temporadas ===== -->
+    <string name="temporada_nueva">Empezar temporada nueva…</string>
+    <string name="temporada_nueva_titulo">¿Empezar una temporada nueva?</string>
+    <string name="temporada_nueva_texto">Desde hoy, el historial y los porcentajes de todas las cuadrillas de este paso empiezan de cero. Los ensayos de antes no se borran: siguen en la temporada anterior, en este mismo menú. La cuadrilla no cambia.</string>
+    <string name="temporada_nueva_empezar">Empezar</string>
+    <string name="temporada_empezada">Temporada nueva empezada</string>
+    <string name="temporada_ya_empezada">Ya has empezado hoy una temporada nueva.</string>
+    <string name="temporada_vacia_titulo">Temporada nueva</string>
+    <string name="temporada_vacia_texto">Todavía no hay ensayos en esta temporada. Los de antes siguen en la temporada anterior: elígela arriba.</string>
+
+    <!-- ===== Día de salida ===== -->
+    <string name="salida">Día de salida</string>
+    <string name="salida_ahora">AHORA · TRAMO %1$d DE %2$d</string>
+    <string name="salida_antes">ANTES DE SALIR</string>
+    <string name="salida_sin_empezar">Todavía no habéis salido</string>
+    <string name="salida_primera">Salida a las %1$s</string>
+    <string name="salida_desde">Desde las %1$s</string>
+    <string name="salida_siguiente">SIGUIENTE · TRAMO %1$d</string>
+    <string name="salida_siguiente_vacia">SIGUIENTE</string>
+    <string name="salida_ultimo">Es el último tramo</string>
+    <string name="salida_dentro">A las %1$s · dentro de %2$s</string>
+    <string name="salida_ya">A las %1$s · ¡ya!</string>
+    <string name="salida_tarde">Era a las %1$s · vais %2$s tarde</string>
+    <string name="salida_anterior">Anterior</string>
+    <string name="salida_siguiente_boton">Siguiente</string>
+    <string name="salida_seguir_hora">Volver a la hora</string>
+    <string name="salida_sin_horas">Los tramos no tienen hora: pasa de uno a otro con los botones. Si apuntas en los relevos la hora de cada tramo (por ejemplo 19:30), la app sabrá cuál toca y podrá avisarte antes de cada relevo.</string>
+    <string name="salida_avisos">Avisos</string>
+    <string name="salida_avisar">Avisarme antes de cada relevo</string>
+    <string name="salida_2_min">2 min</string>
+    <string name="salida_5_min">5 min</string>
+    <string name="salida_10_min">10 min</string>
+    <plurals name="salida_avisos_apagados">
+        <item quantity="one">Te llegará un aviso %1$d minuto antes de cada relevo de hoy, también con el teléfono bloqueado.</item>
+        <item quantity="other">Te llegará un aviso %1$d minutos antes de cada relevo de hoy, también con el teléfono bloqueado.</item>
+    </plurals>
+    <plurals name="salida_avisos_quedan">
+        <item quantity="one">Queda %1$d aviso, %2$d minutos antes de su relevo.</item>
+        <item quantity="other">Quedan %1$d avisos, %2$d minutos antes de cada relevo.</item>
+    </plurals>
+    <string name="salida_avisos_terminados">Ya no quedan relevos por delante.</string>
+    <string name="salida_exactas">Para que lleguen a su minuto, permite «Alarmas y recordatorios».</string>
+    <string name="salida_permitir">Permitir</string>
+    <string name="salida_sin_permiso">Sin permiso para mostrar notificaciones no se puede avisar. Puedes darlo en los ajustes de Android.</string>
+    <string name="salida_sin_relevos_por_delante">No quedan relevos con hora por delante: no hay nada que avisar.</string>
+    <string name="salida_aviso_salida">Salida en %1$d min · %2$s</string>
+    <string name="salida_aviso_relevo">Relevo en %1$d min · %2$s</string>
+    <string name="salida_aviso_salida_ya">Salida ahora · %1$s</string>
+    <string name="salida_aviso_relevo_ya">Relevo ahora · %1$s</string>
+    <string name="salida_aviso_entra">Entra %1$s a las %2$s</string>
+    <string name="salida_aviso_hora">A las %1$s</string>
+    <string name="salida_canal">Relevos del día de salida</string>
+    <string name="salida_canal_texto">Un aviso unos minutos antes de cada relevo</string>
+    <string name="salida_vacia_titulo">Sin tramos todavía</string>
+    <string name="salida_vacia_texto">Apunta primero en los relevos los tramos del recorrido, con la hora de cada uno.</string>
+    <string name="error_sin_app_ajustes">No se han podido abrir los ajustes de Android.</string>
+
+    <!-- ===== Primer uso ===== -->
+    <string name="ejemplo_probar">Probar con un paso de ejemplo</string>
+    <string name="ejemplo_creado">Paso de ejemplo creado: practica con él y bórralo cuando quieras.</string>
+    <string name="entendido">Entendido</string>
+    <string name="consejo_inicio">Toca un paso para pasar lista. En ⋮ tienes el mapa, el historial, los relevos, la citación para el grupo y la opción de compartirlo con otro capataz.</string>
+    <string name="consejo_lista">Toca a cada uno que ha venido y pulsa Guardar para ver el mapa. Con el lápiz corriges su ficha y su teléfono; deslizándolo a un lado lo quitas de la cuadrilla.</string>
+    <string name="consejo_mapa">Toca a un costalero y después otro puesto para cambiarlos de sitio. Con dos dedos acercas el mapa, y las trabajaderas se reordenan arrastrando su asa.</string>
+    <string name="consejo_historial">Toca un día para corregir quién vino. En «Costaleros» ves cuánto ha venido cada uno, y arriba eliges la temporada.</string>
+    <string name="consejo_relevos">Apunta la hora de cada tramo (por ejemplo 19:30): en «Día de salida», la bandera de arriba, verás qué tramo toca y te avisará antes de cada relevo.</string>
+    <string name="consejo_salida">Deja esta pantalla abierta: no se apaga y cambia de tramo sola con la hora. Si vais con retraso, usa Anterior y Siguiente.</string>
+
+    <!-- ===== Premium y anuncios ===== -->
+    <string name="premium_titulo">La Trabajadera Premium</string>
+    <string name="premium_lema">Para quien lleva varias cuadrillas o lo quiere todo sin anuncios. Lo demás sigue siendo gratis.</string>
+    <string name="premium_v_anuncios">Sin anuncios</string>
+    <string name="premium_v_pasos">Pasos ilimitados (sin Premium, %1$d propios)</string>
+    <string name="premium_v_equipo">Equipo ilimitado en cada paso (sin Premium, %1$d personas)</string>
+    <string name="premium_v_informe">Informe completo de la temporada en Excel</string>
+    <string name="premium_v_marca">Imágenes del mapa sin marca</string>
+    <string name="premium_anual">Anual</string>
+    <string name="premium_mensual">Mensual</string>
+    <string name="premium_por_anio">%1$s al año</string>
+    <string name="premium_por_mes">%1$s al mes</string>
+    <string name="premium_dias_gratis">%1$d días gratis</string>
+    <string name="premium_ahorro">Ahorras un %1$d %%</string>
+    <string name="premium_probar">Probar %1$d días gratis</string>
+    <string name="premium_suscribirme">Suscribirme</string>
+    <string name="premium_letra_prueba">Gratis durante %1$d días; después, %2$s. Puedes cancelarla antes en Google Play y no se te cobra nada. Si la cancelas, no pierdes nada de lo que ya tienes.</string>
+    <string name="premium_letra_pequena">Se renueva sola hasta que la canceles en Google Play. Si la cancelas, no pierdes nada de lo que ya tienes.</string>
+    <string name="premium_comprobar">Ya la tengo: comprobar</string>
+    <string name="premium_comprobando">Comprobando con Google Play…</string>
+    <string name="premium_activo">Tienes Premium. ¡Gracias por apoyar La Trabajadera!</string>
+    <string name="premium_gestionar">Gestionar la suscripción</string>
+    <string name="premium_gracias">¡Ya tienes Premium! Gracias.</string>
+    <string name="premium_no_disponible">Ahora no se puede conectar con Google Play. Comprueba la conexión y vuelve a intentarlo.</string>
+    <string name="premium_error_compra">No se ha podido completar la compra. No se te ha cobrado nada.</string>
+    <string name="premium_pendiente">El pago está pendiente. Premium se activará solo en cuanto Google Play lo confirme.</string>
+    <string name="premium_motivo_pasos">Sin Premium puedes tener %1$d pasos propios. Los que ya tienes siguen funcionando igual.</string>
+    <string name="premium_motivo_equipo">Sin Premium puedes compartir cada paso con %1$d personas. Quienes ya están siguen igual.</string>
+    <string name="premium_motivo_informe">El informe completo, con todas las cuadrillas del paso, es de Premium. El Excel de esta cuadrilla sigue siendo gratis.</string>
+    <string name="premium_hazte">Hazte Premium</string>
+    <string name="premium_etiqueta">Premium</string>
+    <string name="ajustes_premium_no">Quita los anuncios y suma pasos y equipo ilimitados, informes completos e imágenes sin marca.</string>
+    <string name="ajustes_premium_si">Tienes Premium: sin anuncios y sin límites.</string>
+    <string name="ajustes_privacidad_anuncios">Privacidad de los anuncios</string>
+    <string name="excel_cuadrilla">Excel de esta cuadrilla</string>
+    <string name="informe_completo">Informe completo del paso</string>
+    <string name="informe_completo_premium">Informe completo del paso · Premium</string>
+    <string name="informe_preparando">Preparando el informe…</string>
+    <string name="anuncio">Anuncio</string>
+    <string name="informe_con_video">Informe completo: ver un vídeo</string>
+    <string name="mapa_con_marca">Compartir la imagen</string>
+    <string name="mapa_sin_marca_video">Sin marca: ver un vídeo</string>
+    <string name="video_no_hay">Ahora no hay ningún vídeo. Prueba dentro de un rato.</string>
+    <string name="informe_titulo">Informe de temporada · %1$s</string>
+    <string name="informe_hoja_resumen">Resumen</string>
+    <string name="informe_cuadrilla">Cuadrilla</string>
+    <string name="informe_faltas_seguidas">Faltas seguidas</string>
+    <string name="informe_archivo">Informe %1$s</string>
+    <string name="informe_vacio">No hay ensayos en esta temporada en ninguna cuadrilla del paso.</string>
+</resources>

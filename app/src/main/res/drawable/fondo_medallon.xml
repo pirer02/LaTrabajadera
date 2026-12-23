@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Medallón de terciopelo para los iconos de cada paso -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:angle="315"
+        android:endColor="#3D0E1A"
+        android:startColor="#6E1E32" />
+    <corners android:radius="14dp" />
+</shape>

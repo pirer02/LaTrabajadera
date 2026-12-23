@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".CrearPaso.FragCrearPaso1">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <com.example.trabajadera.util.ColumnaCentrada
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:maxWidth="@dimen/ancho_maximo_formulario"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/margen"
+            android:paddingVertical="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/tipo_paso"
+                android:textAppearance="@style/Texto.Trabajadera.Seccion" />
+
+            <com.google.android.material.button.MaterialButtonToggleGroup
+                android:id="@+id/tipo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                app:selectionRequired="true"
+                app:singleSelection="true">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/tipoPalio"
+                    style="@style/Widget.Trabajadera.BotonSegmento"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/palio"
+                    app:icon="@drawable/ic_corona" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/tipoMisterio"
+                    style="@style/Widget.Trabajadera.BotonSegmento"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="@string/misterio"
+                    app:icon="@drawable/ic_cruz" />
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/campoNombre"
+                style="@style/Widget.Trabajadera.Campo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:hint="@string/nombre_paso">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/nombre"
+                    style="@style/Widget.Trabajadera.Entrada.Nombre" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/campoHermandad"
+                style="@style/Widget.Trabajadera.Campo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:hint="@string/hermandad">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/hermandad"
+                    style="@style/Widget.Trabajadera.Entrada.Nombre" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/campoCiudad"
+                style="@style/Widget.Trabajadera.Campo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:hint="@string/ciudad">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/ciudad"
+                    style="@style/Widget.Trabajadera.Entrada.Nombre" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/campoCapataz"
+                style="@style/Widget.Trabajadera.Campo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:hint="@string/capataz">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/capataz"
+                    style="@style/Widget.Trabajadera.Entrada.Nombre" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <LinearLayout
+                android:id="@+id/numeros"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:baselineAligned="false">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/campoTrabajaderas"
+                    style="@style/Widget.Trabajadera.Campo"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="12dp"
+                    android:layout_weight="1"
+                    android:hint="@string/numero_trabajaderas"
+                    app:helperText="@string/numero_trabajaderas_ayuda">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/trabajaderas"
+                        style="@style/Widget.Trabajadera.Entrada.Entero"
+                        android:maxLength="1" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/campoCostaleros"
+                    style="@style/Widget.Trabajadera.Campo"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="@string/numero_costaleros"
+                    app:helperText="@string/numero_costaleros_ayuda">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/costaleros"
+                        style="@style/Widget.Trabajadera.Entrada.Entero"
+                        android:imeOptions="actionDone"
+                        android:maxLength="3" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+
+            <!-- Solo al editar: al crear el paso, las cuadrillas se deciden en la última etapa -->
+            <LinearLayout
+                android:id="@+id/seccionCuadrillas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone"
+                tools:visibility="visible">
+
+                <TextView
+                    style="@style/Widget.Trabajadera.TituloSeccion"
+                    android:layout_marginBottom="0dp"
+                    android:paddingStart="0dp"
+                    android:paddingEnd="0dp"
+                    android:text="@string/cuadrillas" />
+
+                <LinearLayout
+                    android:id="@+id/cuadrillas"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/botonCuadrilla"
+                    style="@style/Widget.Trabajadera.Boton.Tonal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="@string/anadir_cuadrilla"
+                    app:icon="@drawable/ic_anadir"
+                    app:iconGravity="textStart" />
+            </LinearLayout>
+        </com.example.trabajadera.util.ColumnaCentrada>
+    </androidx.core.widget.NestedScrollView>
+
+    <com.example.trabajadera.util.ColumnaCentrada
+        android:id="@+id/barraInferior"
+        style="@style/Widget.Trabajadera.BarraInferior">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/botonContinuar"
+            style="@style/Widget.Trabajadera.Boton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/continuar"
+            app:iconGravity="textStart" />
+    </com.example.trabajadera.util.ColumnaCentrada>
+
+    <!-- Anuncio para quien no tiene Premium; oculto si no toca. Separado de los botones de
+         encima para que no se pulse sin querer (AdMob lo penaliza) -->
+    <FrameLayout
+        android:id="@+id/anuncio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="?attr/colorSurfaceContainerLow"
+        android:visibility="gone" />
+</LinearLayout>

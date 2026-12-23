@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="icono_original" type="id" />
+    <item name="mover_delante" type="id" />
+    <item name="mover_detras" type="id" />
+    <item name="enviar_excel" type="id" />
+    <!-- Marca las filas de anuncio: no se pueden deslizar para borrar -->
+    <item name="es_anuncio" type="id" />
+    <item name="compartir_mapa" type="id" />
+</resources>

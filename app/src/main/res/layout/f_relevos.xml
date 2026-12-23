@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".Relevos.FragRelevos">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/barra"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:navigationContentDescription="@string/atras"
+        app:navigationIcon="@drawable/ic_atras"
+        app:title="@string/relevos"
+        tools:subtitle="Misterio de la Sagrada Cena" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <com.example.trabajadera.util.ColumnaCentrada
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_gravity="center_horizontal"
+            android:maxWidth="@dimen/ancho_maximo_contenido">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/lista"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clipToPadding="false"
+                android:paddingHorizontal="@dimen/margen"
+                android:paddingTop="4dp"
+                android:paddingBottom="12dp"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                tools:listitem="@layout/item_tramo" />
+        </com.example.trabajadera.util.ColumnaCentrada>
+
+        <include
+            android:id="@+id/estado"
+            layout="@layout/vista_estado" />
+    </FrameLayout>
+
+    <com.example.trabajadera.util.ColumnaCentrada
+        android:id="@+id/barraInferior"
+        style="@style/Widget.Trabajadera.BarraInferior">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/botonAnadir"
+            style="@style/Widget.Trabajadera.Boton.Tonal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/anadir_tramo"
+            android:visibility="gone"
+            app:icon="@drawable/ic_anadir"
+            app:iconGravity="textStart"
+            tools:visibility="visible" />
+    </com.example.trabajadera.util.ColumnaCentrada>
+
+    <!-- Anuncio para quien no tiene Premium; oculto si no toca. Separado de los botones de
+         encima para que no se pulse sin querer (AdMob lo penaliza) -->
+    <FrameLayout
+        android:id="@+id/anuncio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="?attr/colorSurfaceContainerLow"
+        android:visibility="gone" />
+</LinearLayout>

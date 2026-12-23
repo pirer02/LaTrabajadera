@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".PasarLista.FragMapaCuadrilla">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/barra"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:navigationContentDescription="@string/atras"
+        app:navigationIcon="@drawable/ic_atras"
+        app:title="@string/mapa" />
+
+    <LinearLayout
+        android:id="@+id/cuerpo"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <com.example.trabajadera.util.ColumnaCentrada
+                android:id="@+id/cabeceraMapa"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:gravity="center_vertical"
+                android:maxWidth="@dimen/ancho_maximo_contenido"
+                android:minHeight="48dp"
+                android:orientation="horizontal"
+                android:paddingStart="@dimen/margen"
+                android:paddingTop="8dp"
+                android:paddingEnd="@dimen/margen">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:drawablePadding="4dp"
+                    android:gravity="center_vertical"
+                    android:text="@string/mapa_delante"
+                    android:textAppearance="@style/Texto.Trabajadera.Seccion"
+                    app:drawableStartCompat="@drawable/ic_delante"
+                    app:drawableTint="?attr/colorPrimary" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/botonFuera"
+                    style="@style/Widget.Trabajadera.Boton.Tonal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:visibility="gone"
+                    app:icon="@drawable/ic_grupo"
+                    app:iconSize="18dp"
+                    tools:text="3 sin puesto"
+                    tools:visibility="visible" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/botonVerEntero"
+                    style="@style/Widget.Trabajadera.BotonIcono"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:contentDescription="@string/mapa_ver_entero"
+                    android:tooltipText="@string/mapa_ver_entero"
+                    android:visibility="gone"
+                    app:icon="@drawable/ic_ampliar"
+                    tools:targetApi="26" />
+            </com.example.trabajadera.util.ColumnaCentrada>
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1">
+
+                <com.example.trabajadera.util.ColumnaCentrada
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="center_horizontal"
+                    android:maxWidth="@dimen/ancho_maximo_contenido">
+
+                    <com.example.trabajadera.PasarLista.Mapa.ZoomLayout
+                        android:id="@+id/zoom"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent">
+
+                        <androidx.recyclerview.widget.RecyclerView
+                            android:id="@+id/filas"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:clipToPadding="false"
+                            android:paddingHorizontal="8dp"
+                            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                            tools:listitem="@layout/item_palo" />
+                    </com.example.trabajadera.PasarLista.Mapa.ZoomLayout>
+                </com.example.trabajadera.util.ColumnaCentrada>
+
+                <include
+                    android:id="@+id/estado"
+                    layout="@layout/vista_estado" />
+            </FrameLayout>
+        </LinearLayout>
+
+        <com.google.android.material.divider.MaterialDivider
+            android:id="@+id/separador"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <com.example.trabajadera.util.ColumnaCentrada
+            android:id="@+id/barraInferior"
+            style="@style/Widget.Trabajadera.BarraInferior">
+
+            <LinearLayout
+                android:id="@+id/acciones"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="@string/mapa_ayuda"
+                    android:textAppearance="?attr/textAppearanceBodySmall"
+                    android:textColor="?attr/colorOnSurfaceVariant" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:baselineAligned="false">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/botonOrdenar"
+                        style="@style/Widget.Trabajadera.Boton.Tonal"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:contentDescription="@string/mapa_ordenar"
+                        android:maxLines="1"
+                        android:paddingHorizontal="8dp"
+                        android:text="@string/mapa_ordenar_si"
+                        app:icon="@drawable/ic_ordenar"
+                        app:iconGravity="textStart" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/botonGuardar"
+                        style="@style/Widget.Trabajadera.Boton"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginStart="8dp"
+                        android:layout_weight="1.2"
+                        android:maxLines="1"
+                        android:paddingHorizontal="8dp"
+                        android:text="@string/guardar"
+                        app:iconGravity="textStart" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/seleccion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone"
+                tools:visibility="visible">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:accessibilityLiveRegion="polite"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/seleccionNombre"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:ellipsize="end"
+                            android:maxLines="2"
+                            android:textAppearance="@style/Texto.Trabajadera.TituloTarjeta"
+                            tools:text="Juan Pérez" />
+
+                        <TextView
+                            android:id="@+id/seleccionPuesto"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="@style/Texto.Trabajadera.Apoyo"
+                            tools:text="Puesto 7 · 2ª trabajadera" />
+
+                        <TextView
+                            android:id="@+id/seleccionAltura"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="@style/Texto.Trabajadera.Apoyo"
+                            tools:text="175 + 1,5 = 176,5 cm" />
+                    </LinearLayout>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/botonSoltar"
+                        style="@style/Widget.Trabajadera.BotonIcono"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:contentDescription="@string/mapa_soltar"
+                        app:icon="@drawable/ic_cerrar" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/seleccionAyuda"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:drawablePadding="8dp"
+                    android:gravity="center_vertical"
+                    android:textAppearance="?attr/textAppearanceBodyMedium"
+                    android:textColor="?attr/colorPrimary"
+                    app:drawableStartCompat="@drawable/ic_intercambiar"
+                    app:drawableTint="?attr/colorPrimary"
+                    tools:text="@string/mapa_toca_otro" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:baselineAligned="false">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/botonSuplemento"
+                        style="@style/Widget.Trabajadera.Boton.Tonal"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:paddingHorizontal="8dp"
+                        android:text="@string/suplemento"
+                        app:icon="@drawable/ic_altura"
+                        app:iconGravity="textStart" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/botonCambiar"
+                        style="@style/Widget.Trabajadera.Boton.Tonal"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_marginStart="8dp"
+                        android:layout_weight="1"
+                        android:paddingHorizontal="8dp"
+                        android:text="@string/mapa_cambiar_por"
+                        app:icon="@drawable/ic_persona"
+                        app:iconGravity="textStart" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.example.trabajadera.util.ColumnaCentrada>
+    </LinearLayout>
+
+    <!-- Anuncio para quien no tiene Premium; oculto si no toca. Separado de los botones de
+         encima para que no se pulse sin querer (AdMob lo penaliza) -->
+    <FrameLayout
+        android:id="@+id/anuncio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="?attr/colorSurfaceContainerLow"
+        android:visibility="gone" />
+</LinearLayout>

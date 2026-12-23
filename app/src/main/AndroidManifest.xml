@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Recordatorio de ensayo: mostrar el aviso y volver a ponerlo al encender el teléfono -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <!-- Los avisos de relevo del día de la salida tienen que llegar a su minuto. Desde Android 12
+         lo concede el usuario, y la app funciona igual si no lo hace -->
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+
+    <!-- El identificador publicitario y los anuncios de Android los usa solo AdMob, para los anuncios
+         de quien no tiene Premium, y siempre con el consentimiento que se pide al abrir la app.
+         Las estadísticas tienen apagado su uso más abajo. -->
+    <uses-permission
+        android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"
+        tools:node="remove" />
+
+    <!-- allowBackup=false y extraccion_datos: los datos de los costaleros no salen del teléfono en copias.
+         taskAffinity="": evita que otra app se cuele en nuestra tarea para suplantar el acceso. -->
+    <application
+        android:name=".TrabajaderaApp"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:enableOnBackInvokedCallback="true"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:networkSecurityConfig="@xml/seguridad_red"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:taskAffinity=""
+        android:theme="@style/Theme.Trabajadera"
+        tools:targetApi="36">
+
+        <meta-data
+            android:name="google_analytics_adid_collection_enabled"
+            android:value="false" />
+        <meta-data
+            android:name="google_analytics_default_allow_ad_personalization_signals"
+            android:value="false" />
+
+        <!-- AdMob: el identificador de la app viene de app/build.gradle.kts (de prueba mientras se
+             desarrolla). Se inicia después de pedir el consentimiento, no al arrancar. -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="${admobAppId}" />
+        <meta-data
+            android:name="com.google.android.gms.ads.flag.OPTIMIZE_INITIALIZATION"
+            android:value="true" />
+        <meta-data
+            android:name="com.google.android.gms.ads.flag.OPTIMIZE_AD_LOADING"
+            android:value="true" />
+
+        <!-- Única pantalla de la app que se puede abrir desde fuera -->
+        <activity
+            android:name=".Inicio_Seguridad.PantallaCarga"
+            android:exported="true"
+            android:theme="@style/Theme.Trabajadera.Arranque">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".Inicio_Seguridad.MainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PantallaSesionIniciada"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Recordatorio de ensayo y avisos de relevo. No se exporta: solo le llegan nuestras alarmas y los avisos del sistema -->
+        <receiver
+            android:name=".Avisos.AvisoEnsayo"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED" />
+            </intent-filter>
+        </receiver>
+        <!-- Para enviar el mapa y las hojas de asistencia: solo lo que el capataz decide compartir -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.archivos"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/archivos_compartidos" />
+        </provider>
+    </application>
+
+</manifest>

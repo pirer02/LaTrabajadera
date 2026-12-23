@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- ===== Formas ===== -->
+    <style name="Forma.Trabajadera.Pequena" parent="ShapeAppearance.Material3.Corner.Small">
+        <item name="cornerSize">12dp</item>
+    </style>
+    <style name="Forma.Trabajadera.Mediana" parent="ShapeAppearance.Material3.Corner.Medium">
+        <item name="cornerSize">16dp</item>
+    </style>
+    <style name="Forma.Trabajadera.Grande" parent="ShapeAppearance.Material3.Corner.Large">
+        <item name="cornerSize">20dp</item>
+    </style>
+    <style name="Forma.Trabajadera.Hoja" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">28dp</item>
+        <item name="cornerSizeTopRight">28dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <!-- ===== Textos: los títulos van en serif, como la cartelería cofrade ===== -->
+    <style name="Texto.Trabajadera.Marca" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="fontFamily">serif</item>
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Texto.Trabajadera.TituloGrande" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="fontFamily">serif</item>
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+    <style name="Texto.Trabajadera.Titulo" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">serif</item>
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+    <style name="Texto.Trabajadera.TituloDialogo" parent="MaterialAlertDialog.Material3.Title.Text">
+        <item name="fontFamily">serif</item>
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Texto.Trabajadera.TituloTarjeta" parent="TextAppearance.Material3.TitleMedium">
+        <item name="fontFamily">serif</item>
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+    <style name="Texto.Trabajadera.Cuerpo" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+    <style name="Texto.Trabajadera.Apoyo" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+    <style name="Texto.Trabajadera.Seccion" parent="TextAppearance.Material3.TitleSmall">
+        <item name="android:textColor">?attr/colorPrimary</item>
+    </style>
+
+    <!-- ===== Botones ===== -->
+    <style name="Widget.Trabajadera.Boton" parent="Widget.Material3.Button">
+        <item name="android:minHeight">56dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:maxLines">2</item>
+        <item name="android:ellipsize">end</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="backgroundTint">@color/boton_fondo</item>
+        <item name="android:textColor">@color/boton_texto</item>
+        <item name="iconTint">@color/boton_texto</item>
+        <item name="rippleColor">#33271C00</item>
+    </style>
+    <style name="Widget.Trabajadera.Boton.Secundario" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">56dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:maxLines">2</item>
+        <item name="android:ellipsize">end</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="strokeColor">?attr/colorOutline</item>
+    </style>
+    <style name="Widget.Trabajadera.Boton.Tonal" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:minHeight">48dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="cornerRadius">14dp</item>
+    </style>
+    <style name="Widget.Trabajadera.Boton.Texto" parent="Widget.Material3.Button.TextButton">
+        <item name="android:minHeight">48dp</item>
+    </style>
+    <style name="Widget.Trabajadera.Boton.Peligro" parent="Widget.Trabajadera.Boton.Secundario">
+        <item name="android:textColor">?attr/colorError</item>
+        <item name="iconTint">?attr/colorError</item>
+        <item name="strokeColor">?attr/colorError</item>
+        <item name="rippleColor">?attr/colorErrorContainer</item>
+    </style>
+
+    <style name="Widget.Trabajadera.BotonIcono" parent="Widget.Material3.Button.IconButton">
+        <item name="android:minWidth">48dp</item>
+        <item name="android:minHeight">48dp</item>
+    </style>
+
+    <style name="Widget.Trabajadera.BotonEscalon" parent="Widget.Material3.Button.IconButton.Filled.Tonal">
+        <item name="android:layout_width">56dp</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="iconSize">24dp</item>
+    </style>
+    <style name="Widget.Trabajadera.BotonSegmento" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">52dp</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="iconSize">20dp</item>
+        <item name="backgroundTint">@color/segmento_fondo</item>
+        <item name="android:textColor">@color/segmento_texto</item>
+        <item name="iconTint">@color/segmento_texto</item>
+        <item name="iconGravity">textStart</item>
+    </style>
+
+    <!-- ===== Campos ===== -->
+    <style name="Widget.Trabajadera.Campo" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="shapeAppearance">@style/Forma.Trabajadera.Pequena</item>
+        <item name="errorIconDrawable">@null</item>
+    </style>
+    <style name="Widget.Trabajadera.Campo.Buscador" parent="Widget.Material3.TextInputLayout.OutlinedBox.Dense">
+        <item name="boxBackgroundColor">?attr/colorSurfaceContainerHigh</item>
+        <item name="boxCornerRadiusTopStart">28dp</item>
+        <item name="boxCornerRadiusTopEnd">28dp</item>
+        <item name="boxCornerRadiusBottomStart">28dp</item>
+        <item name="boxCornerRadiusBottomEnd">28dp</item>
+        <item name="boxStrokeWidth">0dp</item>
+        <item name="boxStrokeWidthFocused">0dp</item>
+        <item name="hintEnabled">false</item>
+        <item name="startIconDrawable">@drawable/ic_buscar</item>
+        <item name="endIconMode">clear_text</item>
+    </style>
+
+    <!-- Lo que va dentro de cada campo -->
+    <style name="Widget.Trabajadera.Entrada" parent="Widget.Material3.TextInputEditText.OutlinedBox">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:imeOptions">actionNext</item>
+        <item name="android:importantForAutofill" tools:targetApi="26">no</item>
+        <item name="android:maxLines">1</item>
+    </style>
+    <style name="Widget.Trabajadera.Entrada.Nombre">
+        <item name="android:inputType">textCapWords</item>
+        <item name="android:maxLength">60</item>
+    </style>
+    <style name="Widget.Trabajadera.Entrada.Entero">
+        <item name="android:inputType">number</item>
+    </style>
+    <style name="Widget.Trabajadera.Entrada.Decimal">
+        <!-- numberDecimal rechaza la coma en muchos teclados: se admiten las dos -->
+        <item name="android:inputType">numberDecimal</item>
+        <item name="android:digits">0123456789.,</item>
+        <item name="android:maxLength">6</item>
+        <item name="android:imeOptions">actionDone</item>
+    </style>
+    <style name="Widget.Trabajadera.Entrada.Busqueda" parent="Widget.Material3.TextInputEditText.OutlinedBox.Dense">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:imeOptions">actionSearch</item>
+        <item name="android:importantForAutofill" tools:targetApi="26">no</item>
+        <item name="android:inputType">text|textNoSuggestions</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+
+    <!-- ===== Contenedores ===== -->
+    <style name="Widget.Trabajadera.Tarjeta" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">?attr/colorSurfaceContainer</item>
+        <item name="cardCornerRadius">20dp</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+    <!-- Cada plan de la suscripción: se elige uno tocándolo -->
+    <style name="Widget.Trabajadera.Plan" parent="Widget.Material3.CardView.Outlined">
+        <item name="android:checkable">true</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="strokeColor">@color/borde_plan</item>
+        <item name="checkedIconTint">?attr/colorPrimary</item>
+    </style>
+    <style name="Widget.Trabajadera.Puesto" parent="Widget.Material3.CardView.Outlined">
+        <item name="android:layout_margin">2dp</item>
+        <item name="cardCornerRadius">10dp</item>
+        <item name="strokeWidth">1.5dp</item>
+    </style>
+    <style name="Widget.Trabajadera.TextoPuesto" parent="">
+        <!-- Se encoge hasta caber: los nombres largos en cinco columnas no entran de otra forma -->
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">18dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="autoSizeTextType">uniform</item>
+        <item name="autoSizeMinTextSize">9dp</item>
+        <item name="autoSizeMaxTextSize">13dp</item>
+        <item name="autoSizeStepGranularity">0.5dp</item>
+    </style>
+    <style name="Widget.Trabajadera.BarraInferior" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_gravity">center_horizontal</item>
+        <item name="android:maxWidth">@dimen/ancho_maximo_formulario</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:paddingStart">@dimen/margen</item>
+        <item name="android:paddingEnd">@dimen/margen</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">12dp</item>
+    </style>
+    <style name="Widget.Trabajadera.Barra" parent="Widget.Material3.Toolbar.Surface">
+        <item name="titleTextAppearance">@style/Texto.Trabajadera.Titulo</item>
+        <item name="titleTextColor">?attr/colorOnSurface</item>
+        <item name="subtitleTextColor">?attr/colorOnSurfaceVariant</item>
+        <item name="navigationIconTint">?attr/colorOnSurface</item>
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+    <style name="Widget.Trabajadera.Panel" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">?attr/colorSurfaceContainerLow</item>
+        <item name="android:maxWidth">560dp</item>
+    </style>
+    <style name="Widget.Trabajadera.Aviso" parent="Widget.Material3.Snackbar">
+        <item name="shapeAppearance">@style/Forma.Trabajadera.Pequena</item>
+    </style>
+    <!-- Un paso que es de otro capataz -->
+    <style name="Widget.Trabajadera.Etiqueta.Compartido">
+        <item name="android:backgroundTint">?attr/colorTertiaryContainer</item>
+        <item name="android:textColor">?attr/colorOnTertiaryContainer</item>
+        <item name="android:drawableStart">@drawable/ic_grupo_pequeno</item>
+        <item name="android:drawablePadding">4dp</item>
+        <item name="android:drawableTint">?attr/colorOnTertiaryContainer</item>
+        <item name="android:gravity">center_vertical</item>
+    </style>
+
+    <style name="Widget.Trabajadera.Etiqueta" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/fondo_etiqueta</item>
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+        <item name="android:paddingTop">4dp</item>
+        <item name="android:paddingBottom">4dp</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:textAppearance">?attr/textAppearanceLabelMedium</item>
+        <item name="android:textColor">?attr/colorOnSecondaryContainer</item>
+    </style>
+    <style name="Widget.Trabajadera.TituloSeccion" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">20dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+        <item name="android:paddingStart">4dp</item>
+        <item name="android:paddingEnd">4dp</item>
+        <item name="android:accessibilityHeading" tools:targetApi="28">true</item>
+        <item name="android:textAppearance">@style/Texto.Trabajadera.Seccion</item>
+    </style>
+    <style name="Widget.Trabajadera.Fila" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">8dp</item>
+        <item name="android:drawablePadding">16dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:textAppearance">@style/Texto.Trabajadera.Cuerpo</item>
+    </style>
+    <!-- Fila con interruptor, alineada con las filas de icono -->
+    <style name="Widget.Trabajadera.Interruptor" parent="Widget.Material3.CompoundButton.MaterialSwitch">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:drawablePadding">16dp</item>
+        <item name="android:textAppearance">@style/Texto.Trabajadera.Cuerpo</item>
+        <item name="android:drawableTint">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="Widget.Trabajadera.AvisoConexion" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">?attr/colorTertiaryContainer</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">8dp</item>
+        <item name="android:drawablePadding">12dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:text">@string/sin_conexion_aviso</item>
+        <item name="android:textAppearance">?attr/textAppearanceBodySmall</item>
+        <item name="android:textColor">?attr/colorOnTertiaryContainer</item>
+        <item name="drawableStartCompat">@drawable/ic_sin_conexion</item>
+        <item name="drawableTint">?attr/colorOnTertiaryContainer</item>
+    </style>
+</resources>

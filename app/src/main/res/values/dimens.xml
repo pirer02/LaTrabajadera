@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="margen">16dp</dimen>
+    <!-- margen menos los 6dp que cada tarjeta deja a su alrededor -->
+    <dimen name="margen_lista">10dp</dimen>
+    <dimen name="ancho_maximo_formulario">480dp</dimen>
+    <dimen name="ancho_maximo_contenido">720dp</dimen>
+    <dimen name="emblema_acceso">112dp</dimen>
+    <dimen name="cabecera_acceso">28dp</dimen>
+    <integer name="columnas_pasos">1</integer>
+</resources>

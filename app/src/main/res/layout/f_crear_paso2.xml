@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cuerpo"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".CrearPaso.FragCrearPaso2">
+
+    <com.example.trabajadera.util.ColumnaCentrada
+        android:id="@+id/cabecera"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:maxWidth="@dimen/ancho_maximo_contenido"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/margen"
+        android:paddingTop="12dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/contador"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:accessibilityLiveRegion="polite"
+                android:textAppearance="@style/Texto.Trabajadera.Seccion"
+                tools:text="12 de 35 costaleros" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/botonImportar"
+                style="@style/Widget.Trabajadera.Boton.Texto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/importar_costaleros"
+                app:icon="@drawable/ic_importar" />
+        </LinearLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/buscador"
+            style="@style/Widget.Trabajadera.Campo.Buscador"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="4dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/busqueda"
+                style="@style/Widget.Trabajadera.Entrada.Busqueda"
+                android:hint="@string/buscar_costalero" />
+        </com.google.android.material.textfield.TextInputLayout>
+    </com.example.trabajadera.util.ColumnaCentrada>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <com.example.trabajadera.util.ColumnaCentrada
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_gravity="center_horizontal"
+            android:maxWidth="@dimen/ancho_maximo_contenido">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/lista"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clipToPadding="false"
+                android:paddingHorizontal="@dimen/margen"
+                android:paddingVertical="4dp"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                tools:listitem="@layout/item_costalero" />
+        </com.example.trabajadera.util.ColumnaCentrada>
+
+        <include
+            android:id="@+id/estado"
+            layout="@layout/vista_estado" />
+    </FrameLayout>
+
+    <com.example.trabajadera.util.ColumnaCentrada
+        android:id="@+id/barraInferior"
+        style="@style/Widget.Trabajadera.BarraInferior">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/botonAnadir"
+            style="@style/Widget.Trabajadera.Boton.Tonal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/anadir_costalero"
+            app:icon="@drawable/ic_anadir_persona"
+            app:iconGravity="textStart" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/botonContinuar"
+            style="@style/Widget.Trabajadera.Boton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/continuar" />
+    </com.example.trabajadera.util.ColumnaCentrada>
+
+    <!-- Anuncio para quien no tiene Premium; oculto si no toca. Separado de los botones de
+         encima para que no se pulse sin querer (AdMob lo penaliza) -->
+    <FrameLayout
+        android:id="@+id/anuncio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="?attr/colorSurfaceContainerLow"
+        android:visibility="gone" />
+</LinearLayout>

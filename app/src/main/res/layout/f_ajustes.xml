@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".FragAjustes">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/barra"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:navigationContentDescription="@string/atras"
+        app:navigationIcon="@drawable/ic_atras"
+        app:title="@string/ajustes" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/contenido"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false">
+
+        <com.example.trabajadera.util.ColumnaCentrada
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:maxWidth="@dimen/ancho_maximo_contenido"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/margen"
+            android:paddingTop="8dp"
+            android:paddingBottom="24dp">
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Trabajadera.Tarjeta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:id="@+id/inicial"
+                        android:layout_width="56dp"
+                        android:layout_height="56dp"
+                        android:background="@drawable/fondo_medallon"
+                        android:gravity="center"
+                        android:importantForAccessibility="no"
+                        android:textAppearance="@style/Texto.Trabajadera.Titulo"
+                        android:textColor="@color/oro_claro"
+                        tools:text="M" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/nombre"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="@style/Texto.Trabajadera.TituloTarjeta"
+                            tools:text="Manuel García" />
+
+                        <TextView
+                            android:id="@+id/correo"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textAppearance="@style/Texto.Trabajadera.Apoyo"
+                            tools:text="manuel@ejemplo.es" />
+
+                        <TextView
+                            android:id="@+id/acceso"
+                            style="@style/Widget.Trabajadera.Etiqueta"
+                            android:layout_marginTop="8dp"
+                            tools:text="@string/acceso_correo" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Premium: qué da o, si ya se tiene, cómo gestionarlo -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/tarjetaPremium"
+                style="@style/Widget.Trabajadera.Tarjeta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:drawablePadding="10dp"
+                        android:gravity="center_vertical"
+                        android:text="@string/premium_titulo"
+                        android:textAppearance="@style/Texto.Trabajadera.TituloTarjeta"
+                        app:drawableStartCompat="@drawable/ic_corona"
+                        app:drawableTint="?attr/colorPrimary" />
+
+                    <TextView
+                        android:id="@+id/textoPremium"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:textAppearance="@style/Texto.Trabajadera.Apoyo"
+                        tools:text="@string/ajustes_premium_no" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/botonPremium"
+                        style="@style/Widget.Trabajadera.Boton.Tonal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        tools:text="@string/premium_hazte" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Solo para las cuentas antiguas con contraseña, que ya no sirve para entrar -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/tarjetaUnir"
+                style="@style/Widget.Trabajadera.Tarjeta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:visibility="gone"
+                tools:visibility="visible">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/unir_titulo"
+                        android:textAppearance="@style/Texto.Trabajadera.TituloTarjeta" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="@string/unir_texto"
+                        android:textAppearance="@style/Texto.Trabajadera.Apoyo" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/botonUnirGoogle"
+                        style="@style/Widget.Trabajadera.Boton.Secundario"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:text="@string/unir_con_google"
+                        android:textColor="?attr/colorOnSurface"
+                        app:icon="@drawable/ic_google"
+                        app:iconGravity="textStart"
+                        app:iconPadding="12dp"
+                        app:iconSize="20dp"
+                        app:iconTint="@null" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                style="@style/Widget.Trabajadera.TituloSeccion"
+                android:text="@string/en_este_telefono" />
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Trabajadera.Tarjeta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <com.google.android.material.materialswitch.MaterialSwitch
+                        android:id="@+id/interruptorRecordatorio"
+                        style="@style/Widget.Trabajadera.Interruptor"
+                        android:drawableStart="@drawable/ic_aviso"
+                        android:text="@string/recordatorio" />
+
+                    <LinearLayout
+                        android:id="@+id/opcionesRecordatorio"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:paddingBottom="12dp">
+
+                        <TextView
+                            android:id="@+id/resumenRecordatorio"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:paddingStart="40dp"
+                            android:paddingEnd="0dp"
+                            android:accessibilityLiveRegion="polite"
+                            android:textAppearance="@style/Texto.Trabajadera.Apoyo"
+                            tools:text="Los sábados a las 20:00" />
+
+                        <com.google.android.material.button.MaterialButtonToggleGroup
+                            android:id="@+id/diasRecordatorio"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="12dp"
+                            app:singleSelection="false" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/botonHora"
+                            style="@style/Widget.Trabajadera.Boton.Secundario"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            app:icon="@drawable/ic_reloj"
+                            tools:text="20:00" />
+                    </LinearLayout>
+
+                    <com.google.android.material.divider.MaterialDivider
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:dividerInsetStart="56dp" />
+
+                    <com.google.android.material.materialswitch.MaterialSwitch
+                        android:id="@+id/interruptorBloqueo"
+                        style="@style/Widget.Trabajadera.Interruptor"
+                        android:drawableStart="@drawable/ic_huella"
+                        android:text="@string/bloqueo" />
+
+                    <TextView
+                        android:id="@+id/textoBloqueo"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingStart="56dp"
+                        android:paddingEnd="16dp"
+                        android:paddingBottom="16dp"
+                        android:text="@string/bloqueo_explicacion"
+                        android:textAppearance="@style/Texto.Trabajadera.Apoyo" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                style="@style/Widget.Trabajadera.TituloSeccion"
+                android:text="@string/privacidad" />
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Trabajadera.Tarjeta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:drawablePadding="16dp"
+                    android:gravity="center_vertical"
+                    android:padding="16dp"
+                    android:text="@string/privacidad_texto"
+                    android:textAppearance="@style/Texto.Trabajadera.Apoyo"
+                    app:drawableStartCompat="@drawable/ic_escudo"
+                    app:drawableTint="?attr/colorPrimary" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                style="@style/Widget.Trabajadera.TituloSeccion"
+                android:text="@string/cuenta" />
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Trabajadera.Tarjeta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/filaPrivacidadAnuncios"
+                        style="@style/Widget.Trabajadera.Fila"
+                        android:text="@string/ajustes_privacidad_anuncios"
+                        android:visibility="gone"
+                        app:drawableStartCompat="@drawable/ic_escudo"
+                        app:drawableTint="?attr/colorOnSurfaceVariant" />
+
+                    <com.google.android.material.divider.MaterialDivider
+                        android:id="@+id/divisorPrivacidad"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:visibility="gone"
+                        app:dividerInsetStart="56dp" />
+
+                    <TextView
+                        android:id="@+id/filaSalir"
+                        style="@style/Widget.Trabajadera.Fila"
+                        android:text="@string/cerrar_sesion"
+                        app:drawableStartCompat="@drawable/ic_salir"
+                        app:drawableTint="?attr/colorOnSurfaceVariant" />
+
+                    <com.google.android.material.divider.MaterialDivider
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:dividerInsetStart="56dp" />
+
+                    <TextView
+                        android:id="@+id/filaEliminar"
+                        style="@style/Widget.Trabajadera.Fila"
+                        android:text="@string/eliminar_cuenta"
+                        android:textColor="?attr/colorError"
+                        app:drawableStartCompat="@drawable/ic_borrar"
+                        app:drawableTint="?attr/colorError" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.progressindicator.LinearProgressIndicator
+                android:id="@+id/progreso"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:indeterminate="true"
+                android:visibility="invisible" />
+
+            <TextView
+                android:id="@+id/version"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:gravity="center"
+                android:textAppearance="?attr/textAppearanceBodySmall"
+                android:textColor="?attr/colorOnSurfaceVariant"
+                tools:text="Versión 2.0.0" />
+        </com.example.trabajadera.util.ColumnaCentrada>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Anuncio para quien no tiene Premium; oculto si no toca. Separado de los botones de
+         encima para que no se pulse sin querer (AdMob lo penaliza) -->
+    <FrameLayout
+        android:id="@+id/anuncio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="?attr/colorSurfaceContainerLow"
+        android:visibility="gone" />
+</LinearLayout>
